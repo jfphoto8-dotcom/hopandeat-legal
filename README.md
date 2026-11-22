@@ -318,7 +318,7 @@
     .plan.featured .save { color: rgba(255,255,255,0.8); }
     .plan ul { list-style: none; text-align: left; margin-bottom: 24px; }
     .plan ul li { color: rgba(255,255,255,0.8); font-size: 14px; padding: 5px 0; }
-    .plan ul li::before { content: '✓ '; color: #C47A2B; font-weight: 700; }
+    .plan ul li::before { content: ' '; color: #C47A2B; font-weight: 700; }
     .plan.featured ul li::before { color: white; }
     .plan-cta {
       display: block;
@@ -377,7 +377,7 @@
       <a href="#"><img src="appstore.svg" alt="Download on the App Store" style="height:52px;"></a>
       <a href="#"><img src="googleplay.png" alt="Get it on Google Play" style="height:52px;"></a>
     </div>
-    <p class="scroll-hint">↓ Descubre más</p>
+    <p class="scroll-hint">Descubre más</p>
   </section>
 
   <!-- FEATURES -->
@@ -387,32 +387,32 @@
     <p>Hop&Eat combina datos reales de Google Places con inteligencia artificial para darte la mejor experiencia.</p>
     <div class="grid">
       <div class="card">
-        <div class="card-icon">📍</div>
+        <div class="card-icon"></div>
         <h3>Cerca de ti</h3>
         <p>Detecta tu ubicación automáticamente y muestra los mejores sitios en segundos.</p>
       </div>
       <div class="card">
-        <div class="card-icon">⭐</div>
+        <div class="card-icon"></div>
         <h3>Reseñas reales</h3>
         <p>Valoraciones y reseñas reales de Google Places, siempre actualizadas.</p>
       </div>
       <div class="card">
-        <div class="card-icon">✨</div>
+        <div class="card-icon"></div>
         <h3>Resumen IA <span class="badge-pro">PRO</span></h3>
         <p>Inteligencia artificial analiza las reseñas y te da un resumen claro de lo mejor y lo peor.</p>
       </div>
       <div class="card">
-        <div class="card-icon">❤️</div>
+        <div class="card-icon"></div>
         <h3>Favoritos <span class="badge-pro">PRO</span></h3>
         <p>Guarda tus sitios favoritos y crea listas personalizadas para cada ocasión.</p>
       </div>
       <div class="card">
-        <div class="card-icon">🔍</div>
+        <div class="card-icon"></div>
         <h3>Filtros avanzados <span class="badge-pro">PRO</span></h3>
         <p>Filtra por tipo de cocina, precio, valoración mínima y radio de búsqueda.</p>
       </div>
       <div class="card">
-        <div class="card-icon">📱</div>
+        <div class="card-icon"></div>
         <h3>Compartir</h3>
         <p>Comparte restaurantes por WhatsApp con un solo toque.</p>
       </div>
@@ -490,7 +490,7 @@
         <a href="#" class="plan-cta">Descargar gratis</a>
       </div>
       <div class="plan featured">
-        <div class="plan-name">⭐ Premium Anual</div>
+        <div class="plan-name">Premium Anual</div>
         <div class="price">9,99€<span>/año</span></div>
         <div class="save">Menos de 1€ al mes · Ahorra un 58%</div>
         <ul>
@@ -518,7 +518,7 @@
 
   <!-- FOOTER -->
   <footer>
-    <div class="logo">🍺 Hop&Eat</div>
+    <div class="logo">Hop&Eat</div>
     <p>Encuentra dónde comer, ahora mismo.</p>
     <div class="links">
       <a href="/privacy.html">Política de Privacidad</a>

@@ -266,7 +266,16 @@
       transform: translateY(-4px);
       box-shadow: 0 16px 40px rgba(92, 51, 23, 0.12);
     }
-    .feature-icon { font-size: 34px; margin-bottom: 14px; }
+    /* Line icons (Ionicons outline, as in the app) in a soft caramel badge. */
+    .feature-icon {
+      width: 52px; height: 52px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: #FFF3E8; color: var(--caramel);
+      margin-bottom: 14px;
+    }
+    .feature-icon svg { width: 26px; height: 26px; }
+    .plan-icon { display: inline-flex; vertical-align: -3px; margin-right: 6px; }
+    .plan-icon svg { width: 16px; height: 16px; }
     .feature-card h3 {
       font-size: 17px;
       font-weight: 800;
@@ -474,47 +483,47 @@
         </p>
         <div class="features-grid">
           <div class="feature-card">
-            <div class="feature-icon">📍</div>
+            <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 512 512"><path d="M256 48c-79.5 0-144 61.39-144 137 0 87 96 224.87 131.25 272.49a15.77 15.77 0 0025.5 0C304 409.89 400 272.07 400 185c0-75.61-64.5-137-144-137z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/><circle cx="256" cy="192" r="48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/></svg></div>
             <h3>Cerca de ti</h3>
             <p>Detecta tu ubicación automáticamente y muestra los mejores restaurantes y bares en segundos.</p>
           </div>
           <div class="feature-card">
-            <div class="feature-icon">⭐</div>
+            <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 512 512"><path d="M480 208H308L256 48l-52 160H32l140 96-54 160 138-100 138 100-54-160z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="32"/></svg></div>
             <h3>Reseñas reales</h3>
             <p>Valoraciones y reseñas reales de Google Maps, siempre actualizadas.</p>
           </div>
           <div class="feature-card">
-            <div class="feature-icon">✨</div>
+            <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 512 512"><path d="M259.92 262.91L216.4 149.77a9 9 0 00-16.8 0l-43.52 113.14a9 9 0 01-5.17 5.17L37.77 311.6a9 9 0 000 16.8l113.14 43.52a9 9 0 015.17 5.17l43.52 113.14a9 9 0 0016.8 0l43.52-113.14a9 9 0 015.17-5.17l113.14-43.52a9 9 0 000-16.8l-113.14-43.52a9 9 0 01-5.17-5.17zM108 68L88 16 68 68 16 88l52 20 20 52 20-52 52-20-52-20zM426.67 117.33L400 48l-26.67 69.33L304 144l69.33 26.67L400 240l26.67-69.33L496 144l-69.33-26.67z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/></svg></div>
             <h3>Resumen con IA <span class="pro-chip">PRO</span></h3>
             <p>Un resumen generado con IA a partir de reseñas de Google, con los temas que más se repiten: comida, servicio, ambiente y precio.</p>
           </div>
           <div class="feature-card">
-            <div class="feature-icon">❤️</div>
+            <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 512 512"><path d="M352.92 80C288 80 256 144 256 144s-32-64-96.92-64c-52.76 0-94.54 44.14-95.08 96.81-1.1 109.33 86.73 187.08 183 252.42a16 16 0 0018 0c96.26-65.34 184.09-143.09 183-252.42-.54-52.67-42.32-96.81-95.08-96.81z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/></svg></div>
             <h3>Favoritos <span class="pro-chip">PRO</span></h3>
             <p>Guarda tus sitios favoritos y encuéntralos agrupados por ciudad.</p>
           </div>
           <div class="feature-card">
-            <div class="feature-icon">🔍</div>
+            <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 512 512"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" d="M368 128h80M64 128h240M368 384h80M64 384h240M208 256h240M64 256h80"/><circle cx="336" cy="128" r="32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/><circle cx="176" cy="256" r="32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/><circle cx="336" cy="384" r="32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/></svg></div>
             <h3>Filtros avanzados <span class="pro-chip">PRO</span></h3>
             <p>Filtra por precio y valoración mínima, y amplía el radio de búsqueda hasta 5 km.</p>
           </div>
           <div class="feature-card">
-            <div class="feature-icon">📱</div>
+            <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 512 512"><circle cx="128" cy="256" r="48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/><circle cx="384" cy="112" r="48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/><circle cx="384" cy="400" r="48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" d="M169.83 279.53l172.34 96.94M342.17 135.53l-172.34 96.94"/></svg></div>
             <h3>Comparte al instante</h3>
             <p>Envía cualquier restaurante por WhatsApp, Mensajes, correo o la app que prefieras.</p>
           </div>
           <div class="feature-card">
-            <div class="feature-icon">🛣️</div>
+            <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 512 512"><path d="M448 64L64 240.14h200a8 8 0 018 8V448z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/></svg></div>
             <h3>Modo Ruta <span class="pro-chip">PRO</span></h3>
             <p>Planifica tus paradas en carretera con los mejores restaurantes y áreas de servicio del camino.</p>
           </div>
           <div class="feature-card">
-            <div class="feature-icon">🅿️</div>
+            <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 512 512"><path d="M80 224l37.78-88.15C123.93 121.5 139.6 112 157.11 112h197.78c17.51 0 33.18 9.5 39.33 23.85L432 224M80 224h352v144H80zM112 368v32H80v-32M432 368v32h-32v-32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/><circle cx="144" cy="288" r="16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/><circle cx="368" cy="288" r="16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/></svg></div>
             <h3>Parking <span class="pro-chip">PRO</span></h3>
             <p>Encuentra aparcamiento cerca del restaurante y llega sin dar vueltas.</p>
           </div>
           <div class="feature-card">
-            <div class="feature-icon">🌍</div>
+            <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 512 512"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" d="M48 112h288M192 64v48M272 448l96-224 96 224M301.5 384h133M281.3 112S257 206 199 277 80 384 80 384"/><path d="M256 336s-35-27-72-75-56-85-56-85" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/></svg></div>
             <h3>19 idiomas</h3>
             <p>Usa la app en español, inglés, francés, alemán, árabe, japonés y muchos más.</p>
           </div>
@@ -546,7 +555,7 @@
             <a class="plan-cta" href="#download">Descargar gratis</a>
           </div>
           <div class="plan featured">
-            <div class="plan-name">⭐ Premium</div>
+            <div class="plan-name"><span class="plan-icon"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 512 512"><path d="M480 208H308L256 48l-52 160H32l140 96-54 160 138-100 138 100-54-160z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="32"/></svg></span>Premium</div>
             <div class="price">1,99 €<span>/mes</span></div>
             <div class="price-secondary">o 9,99 €/año</div>
             <div class="save-badge">Ahorra un 58% con el plan anual · 3 días gratis si eres elegible</div>
