@@ -2,3 +2,6 @@
 # here. .well-known holds the iOS Universal Links and Android App Links files.
 include:
   - .well-known
+# Firebase Hosting config (firebase.json, .firebaserc): not part of the site.
+exclude:
+  - firebase.json

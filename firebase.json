@@ -1,0 +1,34 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      ".git",
+      ".git/**",
+      ".firebase/**",
+      ".firebaserc",
+      "firebase.json",
+      "firebase-debug.log",
+      "firebase-debug.*.log",
+      "CNAME",
+      "_config.yml",
+      "dashboard.html",
+      "declaration-cryptologie-france.pdf",
+      "**/node_modules/**"
+    ],
+    "cleanUrls": false,
+    "rewrites": [
+      { "source": "/l/**", "function": { "functionId": "invitePage", "region": "us-central1" } },
+      { "source": "/og/l/**", "function": { "functionId": "invitePage", "region": "us-central1" } }
+    ],
+    "headers": [
+      {
+        "source": "/.well-known/apple-app-site-association",
+        "headers": [{ "key": "Content-Type", "value": "application/json" }]
+      },
+      {
+        "source": "/.well-known/assetlinks.json",
+        "headers": [{ "key": "Content-Type", "value": "application/json" }]
+      }
+    ]
+  }
+}
