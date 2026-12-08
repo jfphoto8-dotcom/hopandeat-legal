@@ -28,8 +28,8 @@
 <div class="lang-badge">English</div>
 
 <h1>Privacy Policy — HopAndEat</h1>
-<p><strong>Last updated:</strong> December 1, 2026<br>
-<strong>Version:</strong> 2.3</p>
+<p><strong>Last updated:</strong> December 8, 2026<br>
+<strong>Version:</strong> 2.3.1</p>
 
 <div class="highlight">
   This Privacy Policy explains how HopAndEat collects, uses, and protects your personal information, in compliance with the <strong>General Data Protection Regulation (GDPR)</strong> and applicable Spanish law.
@@ -49,7 +49,7 @@
 <p>We request access to your GPS location to show nearby restaurants. <strong>Legal basis:</strong> Performance of contract / legitimate interest. Your location is sent directly from your device to Google Maps Platform to run each search, and is never stored on our servers. You can revoke access at any time in your device settings.</p>
 
 <h3>3.2 Account Data</h3>
-<p>From version 1.3.2 you can use the app without an account (see 3.11). You need an account to save favourites, create or join shared lists, and buy or restore Premium. For an account we collect your name, email address, optional profile photo, and authentication provider (Apple, Google or email). <strong>Legal basis:</strong> Performance of contract.</p>
+<p>From version 1.3.2 you can use the app without an account (see 3.11). You need an account to create or join shared lists. Without an account you can also buy or restore Premium and, with Premium, save favourites (see 3.11). For an account we collect your name, email address, optional profile photo, and authentication provider (Apple, Google or email). <strong>Legal basis:</strong> Performance of contract.</p>
 
 <h3>3.3 Favourites and Preferences</h3>
 <p>From version 1.2.1, for each favourite we store only the Google place ID, the city and the date you saved it; the name, rating and photo are fetched live from Google Maps Platform when you view them. Favourites saved with earlier versions may also hold that information until we remove it. Your language and theme preferences stay on your device. <strong>Legal basis:</strong> Performance of contract / consent.</p>
@@ -94,7 +94,7 @@
 </ul>
 
 <h3>3.11 Using the App Without an Account (Anonymous Account)</h3>
-<p>When you open the app without signing in, a Firebase Authentication anonymous account is created so the app works without registering. It holds only a random identifier and the dates it was created and last used; no name, email or other data about you. A guest cannot save anything on our servers. It is used so the app works without an account and so that what you were doing (for example, saving a favourite) is completed when you create your account or sign in. <strong>Legal basis:</strong> Performance of the service you request (Article 6(1)(b) GDPR). The anonymous account is deleted automatically after <strong>30 days without use</strong>, and as soon as you create an account or sign in.</p>
+<p>When you open the app without signing in, a Firebase Authentication anonymous account is created so the app works without registering. It holds a random identifier and the dates it was created and last used; no name, email or other data about you. From version 1.3.2, if you buy Premium without an account, the anonymous account is also linked to your purchase in RevenueCat (to confirm Premium on our server), and we store your favourites (Google place identifier, city and date) and the daily counter of AI summaries, so you keep what you paid for. If you then create an account or sign in, the purchase and the favourites move to that account and the anonymous account is deleted. <strong>Legal basis:</strong> Performance of the service you request (Article 6(1)(b) GDPR). An anonymous account without purchases is deleted automatically after <strong>30 days without use</strong>. One with active Premium is kept while Premium is active; if the purchase has ended, it is deleted after <strong>90 days without use</strong>. The purchase itself belongs to your Apple or Google account, and "Restore purchases" brings it back.</p>
 
 <h2>4. Cookies and Local Storage</h2>
 <p>HopAndEat is a native mobile application and <strong>does not use cookies</strong>, web trackers, pixels, or third-party advertising identifiers of any kind. We use local storage on your own device (AsyncStorage) solely to remember your session (including a guest session), language, theme, profile picture, setup status, whether we have already asked you about notifications, your answer about usage statistics, and an action to complete after you create an account. If you accept usage statistics, the Firebase Analytics SDK also keeps its app instance ID on your device until you turn them off. From version 1.2.1, restaurant data and photos from Google Maps are held in memory only and are not saved to your device. This local data stays on your device, is never transmitted to our servers as a tracking mechanism, and is never shared with third parties for advertising or profiling purposes. If a future web version of HopAndEat introduces cookies, this section will be updated and, where legally required, accompanied by a cookie consent mechanism.</p>
@@ -149,7 +149,7 @@
   <tr><th>Data type</th><th>Retention period</th></tr>
   <tr><td>Location</td><td>Not stored — processed in real time and discarded immediately after use</td></tr>
   <tr><td>Account data (name, email, auth provider, photo)</td><td>Retained while your account is active; deleted within 30 days of an account-deletion request</td></tr>
-  <tr><td>Anonymous account (using the app without an account: random identifier, creation and last-use dates)</td><td>Deleted automatically after 30 days without use, and when you create an account or sign in</td></tr>
+  <tr><td>Anonymous account (using the app without an account: random identifier, creation and last-use dates; with Premium bought without an account, also favourites and the AI summary counter)</td><td>Without purchases: deleted automatically after 30 days without use. With active Premium: kept while it is active. With a purchase that has ended: deleted after 90 days without use. Always deleted when you create an account or sign in, after the purchase and favourites move to it</td></tr>
   <tr><td>Usage statistics (Firebase Analytics, only with your consent)</td><td>2 months; the app instance ID on your device is deleted when you turn statistics off</td></tr>
   <tr><td>Favourites and preferences</td><td>Retained while your account is active; deleted with the account</td></tr>
   <tr><td>Shared lists (lists you own; your membership, first name, votes, join time and last visit in other lists)</td><td>Retained while the list exists and you are a member; deleted when you leave, are removed, the owner deletes the list, or you delete your account</td></tr>
@@ -180,8 +180,8 @@
 <div class="lang-badge">Español</div>
 
 <h1>Política de Privacidad — HopAndEat</h1>
-<p><strong>Última actualización:</strong> 1 de diciembre de 2026<br>
-<strong>Versión:</strong> 2.3</p>
+<p><strong>Última actualización:</strong> 8 de diciembre de 2026<br>
+<strong>Versión:</strong> 2.3.1</p>
 
 <div class="highlight">
   Esta política de privacidad explica cómo HopAndEat recopila, usa y protege tu información personal, de conformidad con el <strong>Reglamento General de Protección de Datos (GDPR)</strong> y la legislación española aplicable.
@@ -201,7 +201,7 @@
 <p>Solicitamos acceso a tu GPS para mostrarte restaurantes cercanos. <strong>Base legal:</strong> Ejecución del contrato / interés legítimo. Tu ubicación se envía directamente desde tu dispositivo a Google Maps Platform para cada búsqueda y nunca se almacena en nuestros servidores. Puedes revocar el acceso en los ajustes de tu dispositivo.</p>
 
 <h3>3.2 Datos de cuenta</h3>
-<p>Desde la versión 1.3.2 puedes usar la app sin cuenta (ver 3.11). Necesitas una cuenta para guardar favoritos, crear listas compartidas o unirte a ellas, y contratar o restaurar Premium. De tu cuenta recopilamos tu nombre, email, foto de perfil (opcional) y proveedor de autenticación (Apple, Google o email). <strong>Base legal:</strong> Ejecución del contrato.</p>
+<p>Desde la versión 1.3.2 puedes usar la app sin cuenta (ver 3.11). Necesitas una cuenta para crear listas compartidas o unirte a ellas. Sin cuenta también puedes contratar o restaurar Premium y, con Premium, guardar favoritos (ver 3.11). De tu cuenta recopilamos tu nombre, email, foto de perfil (opcional) y proveedor de autenticación (Apple, Google o email). <strong>Base legal:</strong> Ejecución del contrato.</p>
 
 <h3>3.3 Favoritos y preferencias</h3>
 <p>Desde la versión 1.2.1, de cada favorito guardamos solo el identificador del sitio en Google, la ciudad y la fecha; el nombre, la valoración y la foto se consultan en directo en Google Maps Platform al verlos. Los favoritos guardados con versiones anteriores pueden conservar esa información hasta que la eliminemos. Tus preferencias de idioma y tema se quedan en tu dispositivo. <strong>Base legal:</strong> Ejecución del contrato / consentimiento.</p>
@@ -246,7 +246,7 @@
 </ul>
 
 <h3>3.11 Uso sin cuenta (cuenta anónima)</h3>
-<p>Al abrir la app sin iniciar sesión se crea una cuenta anónima de Firebase Authentication para que puedas usarla sin registrarte. Guarda solo un identificador aleatorio y las fechas de creación y de último uso; ni nombre, ni correo, ni otros datos tuyos. Sin cuenta no se puede guardar nada en nuestros servidores. Sirve para que la app funcione sin registro y para completar lo que estabas haciendo (por ejemplo, guardar un favorito) cuando creas tu cuenta o inicias sesión. <strong>Base legal:</strong> Ejecución del servicio que solicitas (art. 6.1.b RGPD). La cuenta anónima se borra automáticamente tras <strong>30 días sin uso</strong>, y en cuanto creas una cuenta o inicias sesión.</p>
+<p>Al abrir la app sin iniciar sesión se crea una cuenta anónima de Firebase Authentication para que puedas usarla sin registrarte. Guarda un identificador aleatorio y las fechas de creación y de último uso; ni nombre, ni correo, ni otros datos tuyos. Desde la versión 1.3.2, si contratas Premium sin cuenta, la cuenta anónima queda además vinculada a tu compra en RevenueCat (para confirmar Premium en nuestro servidor), y guardamos tus favoritos (identificador del sitio en Google, ciudad y fecha) y el contador diario de resúmenes IA, para que conserves lo que has pagado. Si después creas una cuenta o inicias sesión, la compra y los favoritos pasan a esa cuenta y la cuenta anónima se borra. <strong>Base legal:</strong> Ejecución del servicio que solicitas (art. 6.1.b RGPD). Una cuenta anónima sin compras se borra automáticamente tras <strong>30 días sin uso</strong>. Una con Premium activo se conserva mientras Premium siga activo; si la compra ha terminado, se borra tras <strong>90 días sin uso</strong>. La compra en sí pertenece a tu cuenta de Apple o de Google, y "Restaurar compras" la recupera.</p>
 
 <h2>4. Cookies y almacenamiento local</h2>
 <p>HopAndEat es una aplicación móvil nativa y <strong>no utiliza cookies</strong>, rastreadores web, píxeles ni identificadores publicitarios de terceros de ningún tipo. Usamos almacenamiento local en tu propio dispositivo (AsyncStorage) únicamente para recordar tu sesión (también la de invitado), idioma, tema, foto de perfil, estado de configuración, si ya te hemos preguntado por las notificaciones, tu respuesta sobre las estadísticas de uso y una acción pendiente de completar al crear tu cuenta. Si aceptas las estadísticas de uso, el SDK de Firebase Analytics guarda además su identificador de instancia en tu dispositivo hasta que las desactives. Desde la versión 1.2.1, los datos y fotos de restaurantes de Google Maps se mantienen solo en memoria y no se guardan en tu dispositivo. Estos datos permanecen en tu dispositivo, nunca se transmiten a nuestros servidores como mecanismo de seguimiento y nunca se comparten con terceros con fines publicitarios o de perfilado. Si en el futuro se lanza una versión web de HopAndEat que utilice cookies, esta sección se actualizará y, cuando la ley lo exija, se acompañará de un mecanismo de consentimiento de cookies.</p>
@@ -301,7 +301,7 @@
   <tr><th>Tipo de dato</th><th>Período de retención</th></tr>
   <tr><td>Ubicación</td><td>No se almacena — se procesa en tiempo real y se descarta inmediatamente tras su uso</td></tr>
   <tr><td>Datos de cuenta (nombre, email, proveedor de autenticación, foto)</td><td>Mientras la cuenta esté activa; se elimina en un plazo de 30 días tras solicitar la eliminación de la cuenta</td></tr>
-  <tr><td>Cuenta anónima (uso sin cuenta: identificador aleatorio, fechas de creación y de último uso)</td><td>Se borra automáticamente tras 30 días sin uso, y al crear una cuenta o iniciar sesión</td></tr>
+  <tr><td>Cuenta anónima (uso sin cuenta: identificador aleatorio, fechas de creación y de último uso; si contratas Premium sin cuenta, también los favoritos y el contador de resúmenes IA)</td><td>Sin compras: se borra automáticamente tras 30 días sin uso. Con Premium activo: se conserva mientras siga activo. Con una compra que ha terminado: se borra tras 90 días sin uso. Siempre se borra al crear una cuenta o iniciar sesión, después de pasar la compra y los favoritos a ella</td></tr>
   <tr><td>Estadísticas de uso (Firebase Analytics, solo con tu consentimiento)</td><td>2 meses; el identificador de instancia de tu dispositivo se borra al desactivarlas</td></tr>
   <tr><td>Favoritos y preferencias</td><td>Mientras la cuenta esté activa; se elimina junto con la cuenta</td></tr>
   <tr><td>Listas compartidas (las que creaste; tu pertenencia, nombre de pila, votos, fecha de entrada y última visita en otras)</td><td>Mientras la lista exista y seas miembro; se eliminan al salir, al ser expulsado, si quien la creó la elimina o al eliminar tu cuenta</td></tr>
@@ -327,7 +327,7 @@
 <p><a href="mailto:support@hopandeat.app">support@hopandeat.app</a></p>
 
 <footer>
-  <p>HopAndEat · hopandeat.app · España · v2.3 · Diciembre 2026</p>
+  <p>HopAndEat · hopandeat.app · España · v2.3.1 · Diciembre 2026</p>
 </footer>
 
 </body>
