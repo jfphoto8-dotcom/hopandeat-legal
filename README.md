@@ -475,7 +475,7 @@
   <section class="pricing">
     <div class="section-label">Precios</div>
     <h2>Simple y transparente</h2>
-    <p>Empieza gratis y desbloquea todo con Premium por menos de 1€ al mes.</p>
+    <p>Empieza gratis y desbloquea todo con Premium desde 1,99 €/mes.</p>
     <div class="plans">
       <div class="plan">
         <div class="plan-name">Gratuito</div>
@@ -491,8 +491,8 @@
       </div>
       <div class="plan featured">
         <div class="plan-name">Premium Anual</div>
-        <div class="price">9,99€<span>/año</span></div>
-        <div class="save">Menos de 1€ al mes · Ahorra un 58%</div>
+        <div class="price">14,99€<span>/año</span></div>
+        <div class="save">~1,25 € al mes · Ahorra un 37%</div>
         <ul>
           <li>Resultados ilimitados</li>
           <li>Resumen IA de reseñas</li>
