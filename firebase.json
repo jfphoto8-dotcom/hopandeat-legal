@@ -22,6 +22,7 @@
     "rewrites": [
       { "source": "/l/**", "function": { "functionId": "invitePage", "region": "us-central1" } },
       { "source": "/og/l/**", "function": { "functionId": "invitePage", "region": "us-central1" } },
+      { "source": "/s/**", "function": { "functionId": "placePage", "region": "us-central1" } },
       { "source": "/index", "destination": "/index.html" },
       { "source": "/privacy", "destination": "/privacy.html" },
       { "source": "/terms", "destination": "/terms.html" },

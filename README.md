@@ -9,7 +9,9 @@ Portada, privacidad, términos, borrar cuenta, "Cómo comprobamos" (reviews), ba
 
 Qué se publica: todos los archivos del commit menos `CNAME`, `_config.yml`, `firebase.json`, `.firebaserc`, `tools/`, `docs/` y **cualquier `.md`** (este README incluido), según el `ignore` de `firebase.json`. `tools/deploy-hosting.sh` comprueba la lista real de subida y para si se colara alguno. (GitHub Pages sí servía `/README.md`; en Firebase da 404.) Además:
 - `/l/**` y `/og/l/**` → función `invitePage` (página y tarjeta de invitación con el nombre de la lista).
+- `/s/**` → función `placePage` (1.4.1): el enlace propio de un sitio compartido, `/s/{placeId}`. Página ligera en 19 idiomas (según Accept-Language) con el nombre, tipo, zona y nota pedidos a Google en cada visita, sin guardarlos (`Cache-Control: no-store`), y el crédito "Google Maps". La imagen de la vista previa es `og-place.png`, estática y sin texto que traducir; se genera con `scripts/render-og-place.mjs` del repo de la app. Detalles: `docs/compartir-sitio.md` del repo de la app.
 - `/privacy`, `/terms`, `/delete-account`, `/reviews`, `/sorteo`, `/index` y `/404` sirven su `.html`, sin redirección, igual que hacía GitHub Pages. **Una página nueva solo tiene URL sin `.html` si se añade aquí** (y a la lista de `tools/check-site.sh`).
+- El AASA abre en la app `/l/*` y `/s/*`. `assetlinks.json` no lleva rutas: en Android las rutas están en el `intentFilters` de `app.json` (una build).
 - `.well-known/assetlinks.json` y `.well-known/apple-app-site-association` salen como `application/json`, con 200 y sin redirección. No se renombran ni se mueven nunca: de ellos dependen los enlaces `/l/` de las apps.
 - Cualquier ruta que no existe sirve `404.html` con estado 404.
 
