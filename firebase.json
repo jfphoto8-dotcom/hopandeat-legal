@@ -11,6 +11,8 @@
       "firebase-debug.*.log",
       "CNAME",
       "_config.yml",
+      "tools/**",
+      "docs/**",
       "dashboard.html",
       "declaration-cryptologie-france.pdf",
       "**/node_modules/**"
@@ -18,7 +20,14 @@
     "cleanUrls": false,
     "rewrites": [
       { "source": "/l/**", "function": { "functionId": "invitePage", "region": "us-central1" } },
-      { "source": "/og/l/**", "function": { "functionId": "invitePage", "region": "us-central1" } }
+      { "source": "/og/l/**", "function": { "functionId": "invitePage", "region": "us-central1" } },
+      { "source": "/index", "destination": "/index.html" },
+      { "source": "/privacy", "destination": "/privacy.html" },
+      { "source": "/terms", "destination": "/terms.html" },
+      { "source": "/delete-account", "destination": "/delete-account.html" },
+      { "source": "/reviews", "destination": "/reviews.html" },
+      { "source": "/sorteo", "destination": "/sorteo.html" },
+      { "source": "/404", "destination": "/404.html" }
     ],
     "headers": [
       {

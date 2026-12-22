@@ -5,3 +5,5 @@ include:
 # Firebase Hosting config (firebase.json, .firebaserc): not part of the site.
 exclude:
   - firebase.json
+  - tools
+  - docs
