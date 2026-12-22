@@ -38,5 +38,5 @@ for u in "${URLS[@]}"; do
   printf '%s %-42s %-38s %s\n' "$m" "$u" "$a" "$b"
 done
 echo "$diffs difference(s). Expected between GitHub Pages and Firebase: apple-app-site-association"
-echo "(content type; also its content while /s/ is not on main), /README.md (404 on Firebase), /l/ (200"
+echo "(content type), /README.md (404 on Firebase), /l/ (200"
 echo "from invitePage) and og-place.png (until it is on main). Between two Firebase hosts: none."
