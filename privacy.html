@@ -28,8 +28,8 @@
 <div class="lang-badge">English</div>
 
 <h1>Privacy Policy — HopAndEat</h1>
-<p><strong>Last updated:</strong> December 1, 2026<br>
-<strong>Version:</strong> 2.3</p>
+<p><strong>Effective date:</strong> December 15, 2026<br>
+<strong>Version:</strong> 2.4</p>
 
 <div class="highlight">
   This Privacy Policy explains how HopAndEat collects, uses, and protects your personal information, in compliance with the <strong>General Data Protection Regulation (GDPR)</strong> and applicable Spanish law.
@@ -46,10 +46,10 @@
 <h2>3. Data We Collect and Legal Basis</h2>
 
 <h3>3.1 Location</h3>
-<p>We request access to your GPS location to show nearby restaurants. <strong>Legal basis:</strong> Performance of contract / legitimate interest. Your location is sent directly from your device to Google Maps Platform to run each search, and is never stored on our servers. You can revoke access at any time in your device settings.</p>
+<p>We request access to your GPS location to show nearby restaurants. <strong>Legal basis:</strong> Performance of contract / legitimate interest. Your location is sent directly from your device to Google Maps Platform to run each search, and is never stored on our servers. From version 1.4.0, to confirm a visit for HopAndEat Reviews, the app may send your position once to our server, which compares it with the place's and discards it (see 3.13). You can revoke access at any time in your device settings.</p>
 
 <h3>3.2 Account Data</h3>
-<p>From version 1.3.2 you can use the app without an account (see 3.11). You need an account to save favourites, create or join shared lists, and buy or restore Premium. For an account we collect your name, email address, optional profile photo, and authentication provider (Apple, Google or email). <strong>Legal basis:</strong> Performance of contract.</p>
+<p>From version 1.3.2 you can use the app without an account (see 3.11). You need an account to create or join shared lists and to give HopAndEat Reviews (see 3.12). Without an account you can also buy or restore Premium and, with Premium, save favourites (see 3.11). For an account we collect your name, email address, optional profile photo, and authentication provider (Apple, Google or email). <strong>Legal basis:</strong> Performance of contract.</p>
 
 <h3>3.3 Favourites and Preferences</h3>
 <p>From version 1.2.1, for each favourite we store only the Google place ID, the city and the date you saved it; the name, rating and photo are fetched live from Google Maps Platform when you view them. Favourites saved with earlier versions may also hold that information until we remove it. Your language and theme preferences stay on your device. <strong>Legal basis:</strong> Performance of contract / consent.</p>
@@ -66,6 +66,7 @@
   <li>Relies on an automated language model and <strong>may produce summaries that are incomplete, outdated, or factually inaccurate</strong></li>
   <li>Is provided for general informational and convenience purposes only, and does not constitute advice of any kind (culinary, dietary, allergen-related, medical, or otherwise)</li>
 </ul>
+<p>Since 1.4.0, the same summary may include a dish that several reviews praise ("Order: …"). It comes from the same reviews, in the same request, and we check that at least three positive reviews name it. No new data about you is sent and nothing is stored.</p>
 <div class="warning">
   <strong>Important:</strong> You are solely responsible for any decision you make in reliance on an AI-generated summary, including decisions related to allergens, dietary restrictions, opening hours, pricing, or the suitability of an establishment. HopAndEat is not liable for any loss, damage, or harm arising from reliance on AI-generated content. Always verify important information directly with the establishment before visiting.
 </div>
@@ -75,7 +76,7 @@
 <p>We use Sentry to detect and fix errors. Crash reports and performance data include technical information such as your device model, operating system and app version. <strong>Legal basis:</strong> Legitimate interest in keeping the app working and secure.</p>
 
 <h3>3.7 Preventing Abuse</h3>
-<p>When you create an account (with email, Apple or Google), we use your IP address to limit how many accounts can be created from one network; with email, we also check the email domain against a list of disposable addresses. We also keep a daily count of AI summaries per user to enforce the limit of 20 a day. <strong>Legal basis:</strong> Legitimate interest in protecting the service.</p>
+<p>When you create an account (with email, Apple or Google), we use your IP address to limit how many accounts can be created from one network; with email, we also check the email domain against a list of disposable addresses. We also keep a daily count of AI summaries per user to enforce the limit of 20 a day. The limits that protect HopAndEat Reviews are described in 3.12. <strong>Legal basis:</strong> Legitimate interest in protecting the service.</p>
 
 <h3>3.8 Shared Lists</h3>
 <p>If you create or join a shared list, the other members of that list can see the list name, your first name (the first word of your display name, never your email), which places you added, your votes and when you joined. Places are stored only as Google place identifiers. To show what is new since your last visit (new members and places), we store when you last opened each list; only you can see it. Anyone with a valid invite link can see the list name, the owner's first name, how many places it has and how many people are in it, but not which places or who. You can leave a list at any time; the owner can remove members or delete the list. When you delete your account, lists you own are deleted and you are removed from the others. <strong>Legal basis:</strong> Performance of the contract (providing the feature you choose to use).</p>
@@ -88,13 +89,37 @@
 <ul>
   <li><strong>What:</strong> app usage events (screens viewed, choosing a place with "Get directions" or "Share", starting a trial or a subscription, seeing the invitation to create an account and creating it), with the place's category and whether you are Premium; the app instance ID (a random identifier for this installation); your device model and operating system, the app version, and your language and approximate country (derived by Google from your IP address, which Google Analytics does not store).</li>
   <li><strong>What not:</strong> your name, email, user ID, precise location, the names of the places you choose, or any advertising identifier (IDFA, Android advertising ID). There is no tracking across other apps or websites, and the data is not used for advertising: Google Signals and ads personalisation are turned off for HopAndEat in every region.</li>
+  <li><strong>New in 1.4.0:</strong> the new events (for example, that a recommended dish was shown or that "Book" was tapped) do not include the place's name or any data about you, and are only sent if you have accepted analytics.</li>
   <li><strong>Legal basis:</strong> your consent (Article 6(1)(a) GDPR).</li>
   <li><strong>Withdrawing consent:</strong> Profile → Privacy → "Usage statistics". Turning it off stops collection and deletes the app instance ID on your device.</li>
   <li><strong>Retention:</strong> Analytics event and user data is kept for 2 months; after that only aggregated reports remain, with no instance ID.</li>
 </ul>
 
 <h3>3.11 Using the App Without an Account (Anonymous Account)</h3>
-<p>When you open the app without signing in, a Firebase Authentication anonymous account is created so the app works without registering. It holds only a random identifier and the dates it was created and last used; no name, email or other data about you. A guest cannot save anything on our servers. It is used so the app works without an account and so that what you were doing (for example, saving a favourite) is completed when you create your account or sign in. <strong>Legal basis:</strong> Performance of the service you request (Article 6(1)(b) GDPR). The anonymous account is deleted automatically after <strong>30 days without use</strong>, and as soon as you create an account or sign in.</p>
+<p>When you open the app without signing in, a Firebase Authentication anonymous account is created so the app works without registering. It holds a random identifier and the dates it was created and last used; no name, email or other data about you. From version 1.3.2, if you buy Premium without an account, the anonymous account is also linked to your purchase in RevenueCat (to confirm Premium on our server), and we store your favourites (Google place identifier, city and date) and the daily counter of AI summaries, so you keep what you paid for. If you then create an account or sign in, the purchase and the favourites move to that account and the anonymous account is deleted. <strong>Legal basis:</strong> Performance of the service you request (Article 6(1)(b) GDPR). An anonymous account without purchases is deleted automatically after <strong>30 days without use</strong>. One with active Premium is kept while Premium is active; if the purchase has ended, it is deleted after <strong>90 days without use</strong>. The purchase itself belongs to your Apple or Google account, and "Restore purchases" brings it back.</p>
+
+<h3>3.12 HopAndEat Reviews</h3>
+<p>If you have a registered account, you can say whether you would go back to a place and pick up to three highlights (good or bad). Guests cannot review.</p>
+<ul>
+  <li>We store your vote with your user identifier, the place identifier, the date and whether your visit was confirmed.</li>
+  <li>The app only shows each place's totals ("8 out of 10 would go back"), never who voted. You can see your own vote.</li>
+  <li>To prevent fake votes we apply per-account and per-network limits and review bursts of votes. For this we temporarily process an identifier derived from your IP address.</li>
+  <li><strong>Legal basis:</strong> performance of the service you request when you vote (Article 6(1)(b) GDPR); anti-fraud checks, our legitimate interest in reviews being reliable (Article 6(1)(f) GDPR).</li>
+  <li><strong>Retention:</strong> until you delete your account. A place's totals cannot identify you and are kept.</li>
+</ul>
+<p>How reviews are checked and counted: <a href="reviews.html">HopAndEat Reviews: how we check</a>.</p>
+
+<h3>3.13 Visit Confirmation</h3>
+<p>When you tap "Directions" or when you open a place's page while you are next to it, the app sends your position once to our server to check whether you are at the place.</p>
+<ul>
+  <li>With "Directions", the check happens when you open the app near the place within the next hours.</li>
+  <li>When you open a place's page, the app reads your location once on the phone and only sends it if you are within about 100 metres of the place. Opening the app alone never triggers it.</li>
+  <li>The server compares your position with the place's and discards it.</li>
+  <li>We only keep the fact that you visited that place and when, for at most 72 hours. That way your review counts as verified. It is also deleted, together with your votes, if you delete your account.</li>
+  <li>We never store your position or your routes.</li>
+  <li>The check only happens with the app open, with a registered account and with your location permission. You can withdraw that permission in your phone settings at any time. Each account has a daily limit of checks.</li>
+  <li><strong>Legal basis:</strong> performance of the service you request (Article 6(1)(b) GDPR).</li>
+</ul>
 
 <h2>4. Cookies and Local Storage</h2>
 <p>HopAndEat is a native mobile application and <strong>does not use cookies</strong>, web trackers, pixels, or third-party advertising identifiers of any kind. We use local storage on your own device (AsyncStorage) solely to remember your session (including a guest session), language, theme, profile picture, setup status, whether we have already asked you about notifications, your answer about usage statistics, and an action to complete after you create an account. If you accept usage statistics, the Firebase Analytics SDK also keeps its app instance ID on your device until you turn them off. From version 1.2.1, restaurant data and photos from Google Maps are held in memory only and are not saved to your device. This local data stays on your device, is never transmitted to our servers as a tracking mechanism, and is never shared with third parties for advertising or profiling purposes. If a future web version of HopAndEat introduces cookies, this section will be updated and, where legally required, accompanied by a cookie consent mechanism.</p>
@@ -103,7 +128,7 @@
 <p>Some providers are located outside the European Economic Area (EEA). Transfers are covered by appropriate safeguards (EU Standard Contractual Clauses, the EU-U.S. Data Privacy Framework where applicable, or adequacy decisions).</p>
 <table>
   <tr><th>Service</th><th>Data it receives</th><th>Why</th><th>Location</th><th>Privacy Policy</th></tr>
-  <tr><td>Firebase / Google Cloud (Authentication, Firestore, Storage, Cloud Functions)</td><td>Name, email, sign-in provider, user ID (including the anonymous account's identifier when you use the app without an account), profile photo, favourites (place ID, city, date), shared lists, daily AI usage count, push notification tokens with platform and app language, notification settings, and your IP address when you create an account</td><td>Accounts, data storage, server functions and blocking automated sign-ups</td><td>USA</td><td><a href="https://firebase.google.com/support/privacy">View</a></td></tr>
+  <tr><td>Firebase / Google Cloud (Authentication, Firestore, Storage, Cloud Functions)</td><td>Name, email, sign-in provider, user ID (including the anonymous account's identifier when you use the app without an account), profile photo, favourites (place ID, city, date), shared lists, daily AI usage count, push notification tokens with platform and app language, notification settings, your IP address when you create an account, HopAndEat Reviews votes, confirmed visits (place and time, never your position) and an identifier derived from your IP address for anti-fraud limits</td><td>Accounts, data storage, server functions, confirming visits and blocking automated sign-ups and fake votes</td><td>USA</td><td><a href="https://firebase.google.com/support/privacy">View</a></td></tr>
   <tr><td>Google Analytics for Firebase (Google Ireland Ltd.; Google LLC)</td><td>Only with your consent: app usage events, app instance ID, device model, operating system, app version, language and approximate country. No user ID and no advertising identifier</td><td>Usage statistics to improve the app</td><td>EU/USA</td><td><a href="https://policies.google.com/privacy">View</a></td></tr>
   <tr><td>Google Maps Platform (Places, Geocoding, Routes)</td><td>Your location or the address you search for, search text, Route Mode origin and destination, language and IP address. This goes directly from your device</td><td>Finding places, reviews, photos, opening hours, parking and routes</td><td>USA</td><td><a href="https://policies.google.com/privacy">View</a></td></tr>
   <tr><td>Sign in with Apple / Google Sign-In</td><td>Name, email and account identifier, only if you choose that sign-in method</td><td>Signing in</td><td>USA/Ireland</td><td><a href="https://policies.google.com/privacy">View</a></td></tr>
@@ -115,6 +140,7 @@
   <tr><td>Apple App Store</td><td>Purchase and payment data. We never receive your card details</td><td>iOS distribution and payments</td><td>USA/Ireland</td><td><a href="https://www.apple.com/legal/privacy/">View</a></td></tr>
   <tr><td>Google Play</td><td>Purchase and payment data. We never receive your card details</td><td>Android distribution and payments</td><td>USA</td><td><a href="https://policies.google.com/privacy">View</a></td></tr>
 </table>
+<p><strong>Navigation and booking apps.</strong> If you tap "Directions", "Open route in…" or "Book", we open another app or website (Google Maps, Apple Maps, Waze or the place's website) with the destination or the stops. From then on, its own terms and privacy policy apply. Your preferred navigation app is stored only on your phone.</p>
 <p>We do not sell, rent, or share your personal data with third parties for advertising purposes.</p>
 
 <h2>6. Third-Party Data Accuracy and Limitation of Liability</h2>
@@ -147,9 +173,13 @@
 <h2>9. Data Retention Periods</h2>
 <table>
   <tr><th>Data type</th><th>Retention period</th></tr>
-  <tr><td>Location</td><td>Not stored — processed in real time and discarded immediately after use</td></tr>
+  <tr><td>Location (including the position used to confirm a visit)</td><td>Not stored — processed in real time and discarded immediately after use</td></tr>
+  <tr><td>Confirmed visit (place and time)</td><td>Up to 72 hours; deleted earlier if you delete your account</td></tr>
+  <tr><td>HopAndEat Reviews votes</td><td>Until you delete your account; a place's totals cannot identify you and are kept</td></tr>
+  <tr><td>Network identifier for anti-fraud limits</td><td>Up to 48 hours</td></tr>
+  <tr><td>Weekly counter of "I've been" reviews</td><td>Up to 8 days</td></tr>
   <tr><td>Account data (name, email, auth provider, photo)</td><td>Retained while your account is active; deleted within 30 days of an account-deletion request</td></tr>
-  <tr><td>Anonymous account (using the app without an account: random identifier, creation and last-use dates)</td><td>Deleted automatically after 30 days without use, and when you create an account or sign in</td></tr>
+  <tr><td>Anonymous account (using the app without an account: random identifier, creation and last-use dates; with Premium bought without an account, also favourites and the AI summary counter)</td><td>Without purchases: deleted automatically after 30 days without use. With active Premium: kept while it is active. With a purchase that has ended: deleted after 90 days without use. Always deleted when you create an account or sign in, after the purchase and favourites move to it</td></tr>
   <tr><td>Usage statistics (Firebase Analytics, only with your consent)</td><td>2 months; the app instance ID on your device is deleted when you turn statistics off</td></tr>
   <tr><td>Favourites and preferences</td><td>Retained while your account is active; deleted with the account</td></tr>
   <tr><td>Shared lists (lists you own; your membership, first name, votes, join time and last visit in other lists)</td><td>Retained while the list exists and you are a member; deleted when you leave, are removed, the owner deletes the list, or you delete your account</td></tr>
@@ -180,8 +210,8 @@
 <div class="lang-badge">Español</div>
 
 <h1>Política de Privacidad — HopAndEat</h1>
-<p><strong>Última actualización:</strong> 1 de diciembre de 2026<br>
-<strong>Versión:</strong> 2.3</p>
+<p><strong>Fecha de vigencia:</strong> 15 de diciembre de 2026<br>
+<strong>Versión:</strong> 2.4</p>
 
 <div class="highlight">
   Esta política de privacidad explica cómo HopAndEat recopila, usa y protege tu información personal, de conformidad con el <strong>Reglamento General de Protección de Datos (GDPR)</strong> y la legislación española aplicable.
@@ -198,10 +228,10 @@
 <h2>3. Datos que recopilamos y base legal</h2>
 
 <h3>3.1 Ubicación</h3>
-<p>Solicitamos acceso a tu GPS para mostrarte restaurantes cercanos. <strong>Base legal:</strong> Ejecución del contrato / interés legítimo. Tu ubicación se envía directamente desde tu dispositivo a Google Maps Platform para cada búsqueda y nunca se almacena en nuestros servidores. Puedes revocar el acceso en los ajustes de tu dispositivo.</p>
+<p>Solicitamos acceso a tu GPS para mostrarte restaurantes cercanos. <strong>Base legal:</strong> Ejecución del contrato / interés legítimo. Tu ubicación se envía directamente desde tu dispositivo a Google Maps Platform para cada búsqueda y nunca se almacena en nuestros servidores. Desde la versión 1.4.0, para comprobar una visita en Opiniones HopAndEat, la app puede enviar tu posición una sola vez a nuestro servidor, que la compara con la del sitio y la descarta (ver 3.13). Puedes revocar el acceso en los ajustes de tu dispositivo.</p>
 
 <h3>3.2 Datos de cuenta</h3>
-<p>Desde la versión 1.3.2 puedes usar la app sin cuenta (ver 3.11). Necesitas una cuenta para guardar favoritos, crear listas compartidas o unirte a ellas, y contratar o restaurar Premium. De tu cuenta recopilamos tu nombre, email, foto de perfil (opcional) y proveedor de autenticación (Apple, Google o email). <strong>Base legal:</strong> Ejecución del contrato.</p>
+<p>Desde la versión 1.3.2 puedes usar la app sin cuenta (ver 3.11). Necesitas una cuenta para crear listas compartidas o unirte a ellas y para opinar en Opiniones HopAndEat (ver 3.12). Sin cuenta también puedes contratar o restaurar Premium y, con Premium, guardar favoritos (ver 3.11). De tu cuenta recopilamos tu nombre, email, foto de perfil (opcional) y proveedor de autenticación (Apple, Google o email). <strong>Base legal:</strong> Ejecución del contrato.</p>
 
 <h3>3.3 Favoritos y preferencias</h3>
 <p>Desde la versión 1.2.1, de cada favorito guardamos solo el identificador del sitio en Google, la ciudad y la fecha; el nombre, la valoración y la foto se consultan en directo en Google Maps Platform al verlos. Los favoritos guardados con versiones anteriores pueden conservar esa información hasta que la eliminemos. Tus preferencias de idioma y tema se quedan en tu dispositivo. <strong>Base legal:</strong> Ejecución del contrato / consentimiento.</p>
@@ -218,6 +248,7 @@
   <li>Se basa en un modelo de lenguaje automatizado y <strong>puede generar resúmenes incompletos, desactualizados o inexactos</strong></li>
   <li>Se ofrece únicamente con fines informativos y de conveniencia, y no constituye asesoramiento de ningún tipo (culinario, dietético, sobre alérgenos, médico u otro)</li>
 </ul>
+<p>Desde la 1.4.0, el mismo resumen puede incluir un plato que varias reseñas elogian («Pide: …»). Sale de las mismas reseñas, en la misma petición, y comprobamos que al menos tres reseñas positivas lo nombran. No se envía ningún dato tuyo nuevo y no se guarda.</p>
 <div class="warning">
   <strong>Importante:</strong> Eres el único responsable de cualquier decisión que tomes basándote en un resumen generado por IA, incluidas decisiones relacionadas con alérgenos, restricciones dietéticas, horarios, precios o la idoneidad de un establecimiento. HopAndEat no se hace responsable de ninguna pérdida, daño o perjuicio derivado de confiar en contenido generado por IA. Verifica siempre la información importante directamente con el establecimiento antes de acudir.
 </div>
@@ -227,7 +258,7 @@
 <p>Usamos Sentry para detectar y corregir errores. Los informes de fallos y los datos de rendimiento incluyen información técnica como el modelo del dispositivo, el sistema operativo y la versión de la app. <strong>Base legal:</strong> Interés legítimo en mantener la app funcionando y segura.</p>
 
 <h3>3.7 Prevención de abusos</h3>
-<p>Al crear una cuenta (con correo, Apple o Google) usamos tu dirección IP para limitar cuántas cuentas se crean desde una misma red; con correo, además comprobamos el dominio frente a una lista de direcciones desechables. También guardamos un contador diario de resúmenes IA por usuario para aplicar el límite de 20 al día. <strong>Base legal:</strong> Interés legítimo en proteger el servicio.</p>
+<p>Al crear una cuenta (con correo, Apple o Google) usamos tu dirección IP para limitar cuántas cuentas se crean desde una misma red; con correo, además comprobamos el dominio frente a una lista de direcciones desechables. También guardamos un contador diario de resúmenes IA por usuario para aplicar el límite de 20 al día. Los límites que protegen las Opiniones HopAndEat se describen en 3.12. <strong>Base legal:</strong> Interés legítimo en proteger el servicio.</p>
 
 <h3>3.8 Listas compartidas</h3>
 <p>Si creas una lista compartida o te unes a una, los demás miembros pueden ver el nombre de la lista, tu nombre de pila (la primera palabra de tu nombre visible, nunca tu correo), qué sitios has añadido, tus votos y cuándo te uniste. Los sitios se guardan solo como identificadores de lugar de Google. Para mostrarte las novedades desde tu última visita (nuevos miembros y sitios), guardamos cuándo abriste cada lista por última vez; solo lo ves tú. Cualquiera con un enlace de invitación válido puede ver el nombre de la lista, el nombre de pila de quien la creó y cuántos sitios y cuántas personas tiene, pero no cuáles ni quiénes. Puedes salir de una lista cuando quieras; quien la creó puede expulsar a miembros o eliminarla. Al eliminar tu cuenta se borran las listas que creaste y se te quita de las demás. <strong>Base legal:</strong> Ejecución del contrato (prestarte la función que eliges usar).</p>
@@ -240,13 +271,37 @@
 <ul>
   <li><strong>Qué:</strong> eventos de uso de la app (pantallas vistas, elegir un sitio con "Cómo llegar" o "Compartir", iniciar una prueba o una suscripción, ver la invitación a crear una cuenta y crearla), con la categoría del sitio y si eres Premium; el identificador de instancia de la app (un identificador aleatorio de esta instalación); el modelo y sistema operativo de tu dispositivo, la versión de la app, y tu idioma y país aproximado (que Google deduce de tu dirección IP; Google Analytics no guarda la IP).</li>
   <li><strong>Qué no:</strong> ni tu nombre, ni tu correo, ni tu identificador de usuario, ni tu ubicación precisa, ni los nombres de los sitios que eliges, ni ningún identificador publicitario (IDFA, ID de publicidad de Android). No hay seguimiento en otras apps ni webs, y los datos no se usan para publicidad: Google Signals y la personalización de anuncios están desactivados para HopAndEat en todas las regiones.</li>
+  <li><strong>Novedades de la 1.4.0:</strong> los eventos nuevos (por ejemplo, que se ha mostrado un plato recomendado o que se ha pulsado «Reservar») no llevan el nombre del sitio ni datos tuyos, y solo se envían si has aceptado la analítica.</li>
   <li><strong>Base legal:</strong> tu consentimiento (art. 6.1.a RGPD).</li>
   <li><strong>Cómo retirarlo:</strong> Perfil → Privacidad → "Estadísticas de uso". Al desactivarlo se deja de recoger y se borra el identificador de instancia de tu dispositivo.</li>
   <li><strong>Conservación:</strong> los datos de eventos y de usuario de Analytics se conservan 2 meses; después solo quedan informes agregados, sin identificador de instancia.</li>
 </ul>
 
 <h3>3.11 Uso sin cuenta (cuenta anónima)</h3>
-<p>Al abrir la app sin iniciar sesión se crea una cuenta anónima de Firebase Authentication para que puedas usarla sin registrarte. Guarda solo un identificador aleatorio y las fechas de creación y de último uso; ni nombre, ni correo, ni otros datos tuyos. Sin cuenta no se puede guardar nada en nuestros servidores. Sirve para que la app funcione sin registro y para completar lo que estabas haciendo (por ejemplo, guardar un favorito) cuando creas tu cuenta o inicias sesión. <strong>Base legal:</strong> Ejecución del servicio que solicitas (art. 6.1.b RGPD). La cuenta anónima se borra automáticamente tras <strong>30 días sin uso</strong>, y en cuanto creas una cuenta o inicias sesión.</p>
+<p>Al abrir la app sin iniciar sesión se crea una cuenta anónima de Firebase Authentication para que puedas usarla sin registrarte. Guarda un identificador aleatorio y las fechas de creación y de último uso; ni nombre, ni correo, ni otros datos tuyos. Desde la versión 1.3.2, si contratas Premium sin cuenta, la cuenta anónima queda además vinculada a tu compra en RevenueCat (para confirmar Premium en nuestro servidor), y guardamos tus favoritos (identificador del sitio en Google, ciudad y fecha) y el contador diario de resúmenes IA, para que conserves lo que has pagado. Si después creas una cuenta o inicias sesión, la compra y los favoritos pasan a esa cuenta y la cuenta anónima se borra. <strong>Base legal:</strong> Ejecución del servicio que solicitas (art. 6.1.b RGPD). Una cuenta anónima sin compras se borra automáticamente tras <strong>30 días sin uso</strong>. Una con Premium activo se conserva mientras Premium siga activo; si la compra ha terminado, se borra tras <strong>90 días sin uso</strong>. La compra en sí pertenece a tu cuenta de Apple o de Google, y "Restaurar compras" la recupera.</p>
+
+<h3>3.12 Opiniones HopAndEat</h3>
+<p>Si tienes cuenta registrada, puedes decir si volverías a un sitio y marcar hasta tres aspectos destacados (a favor o en contra). Los invitados no pueden opinar.</p>
+<ul>
+  <li>Guardamos tu voto con tu identificador de usuario, el identificador del sitio, la fecha y si tu visita estaba comprobada.</li>
+  <li>En la app solo se muestran los totales de cada sitio («8 de 10 volverían»), nunca quién ha votado. Tú puedes ver tu propio voto.</li>
+  <li>Para evitar votos falsos aplicamos límites por cuenta y por red, y revisamos ráfagas de votos. Para eso tratamos, de forma temporal, un identificador derivado de tu dirección IP.</li>
+  <li><strong>Base legal:</strong> ejecución del servicio que pides al votar (art. 6.1.b RGPD); los controles contra el fraude, en nuestro interés legítimo en que las opiniones sean fiables (art. 6.1.f RGPD).</li>
+  <li><strong>Conservación:</strong> hasta que borres tu cuenta. Los totales del sitio no permiten identificarte y se mantienen.</li>
+</ul>
+<p>Cómo se comprueban y se cuentan las opiniones: <a href="reviews.html#es">Opiniones HopAndEat: cómo lo comprobamos</a>.</p>
+
+<h3>3.13 Comprobación de visitas</h3>
+<p>Cuando pulsas «Cómo llegar» o cuando abres la ficha estando junto al sitio, la app envía tu posición una sola vez a nuestro servidor para comprobar si estás en el sitio.</p>
+<ul>
+  <li>Con «Cómo llegar», la comprobación se hace cuando abres la app cerca del sitio en las horas siguientes.</li>
+  <li>Al abrir la ficha de un sitio, la app lee tu ubicación una vez en el móvil y solo la envía si estás a unos 100 metros de él. Nunca se hace solo por abrir la app.</li>
+  <li>El servidor compara tu posición con la del sitio y la descarta.</li>
+  <li>Solo guardamos que visitaste ese sitio y cuándo, durante 72 horas como máximo. Así tu opinión cuenta como verificada. También se borra, junto con tus votos, si eliminas tu cuenta.</li>
+  <li>Nunca guardamos tu posición ni tus rutas.</li>
+  <li>La comprobación solo se hace con la app abierta, con cuenta registrada y con tu permiso de ubicación. Puedes retirar ese permiso en los ajustes del móvil cuando quieras. Cada cuenta tiene un límite diario de comprobaciones.</li>
+  <li><strong>Base legal:</strong> ejecución del servicio que pides (art. 6.1.b RGPD).</li>
+</ul>
 
 <h2>4. Cookies y almacenamiento local</h2>
 <p>HopAndEat es una aplicación móvil nativa y <strong>no utiliza cookies</strong>, rastreadores web, píxeles ni identificadores publicitarios de terceros de ningún tipo. Usamos almacenamiento local en tu propio dispositivo (AsyncStorage) únicamente para recordar tu sesión (también la de invitado), idioma, tema, foto de perfil, estado de configuración, si ya te hemos preguntado por las notificaciones, tu respuesta sobre las estadísticas de uso y una acción pendiente de completar al crear tu cuenta. Si aceptas las estadísticas de uso, el SDK de Firebase Analytics guarda además su identificador de instancia en tu dispositivo hasta que las desactives. Desde la versión 1.2.1, los datos y fotos de restaurantes de Google Maps se mantienen solo en memoria y no se guardan en tu dispositivo. Estos datos permanecen en tu dispositivo, nunca se transmiten a nuestros servidores como mecanismo de seguimiento y nunca se comparten con terceros con fines publicitarios o de perfilado. Si en el futuro se lanza una versión web de HopAndEat que utilice cookies, esta sección se actualizará y, cuando la ley lo exija, se acompañará de un mecanismo de consentimiento de cookies.</p>
@@ -255,7 +310,7 @@
 <p>Algunos proveedores están fuera del Espacio Económico Europeo (EEE). Las transferencias se realizan con las salvaguardas adecuadas (cláusulas contractuales tipo de la UE, el Marco de Privacidad de Datos UE-EE.UU. cuando resulte aplicable, o decisiones de adecuación).</p>
 <table>
   <tr><th>Servicio</th><th>Datos que recibe</th><th>Para qué</th><th>Ubicación</th><th>Política</th></tr>
-  <tr><td>Firebase / Google Cloud (Authentication, Firestore, Storage, Cloud Functions)</td><td>Nombre, correo, proveedor de acceso, identificador de usuario (también el de la cuenta anónima si usas la app sin cuenta), foto de perfil, favoritos (identificador del sitio, ciudad y fecha), listas compartidas, contador diario de uso de la IA, tokens de notificaciones push con la plataforma y el idioma de la app, ajustes de notificaciones y tu dirección IP al crear una cuenta</td><td>Cuentas, almacenamiento de datos, funciones de servidor y bloqueo de registros automatizados</td><td>EE.UU.</td><td><a href="https://firebase.google.com/support/privacy">Ver</a></td></tr>
+  <tr><td>Firebase / Google Cloud (Authentication, Firestore, Storage, Cloud Functions)</td><td>Nombre, correo, proveedor de acceso, identificador de usuario (también el de la cuenta anónima si usas la app sin cuenta), foto de perfil, favoritos (identificador del sitio, ciudad y fecha), listas compartidas, contador diario de uso de la IA, tokens de notificaciones push con la plataforma y el idioma de la app, ajustes de notificaciones, tu dirección IP al crear una cuenta, votos de Opiniones HopAndEat, visitas comprobadas (sitio y hora, nunca tu posición) y un identificador derivado de tu dirección IP para los límites contra el fraude</td><td>Cuentas, almacenamiento de datos, funciones de servidor, comprobación de visitas y bloqueo de registros automatizados y votos falsos</td><td>EE.UU.</td><td><a href="https://firebase.google.com/support/privacy">Ver</a></td></tr>
   <tr><td>Google Analytics para Firebase (Google Ireland Ltd.; Google LLC)</td><td>Solo con tu consentimiento: eventos de uso de la app, identificador de instancia, modelo del dispositivo, sistema operativo, versión de la app, idioma y país aproximado. Sin identificador de usuario ni identificador publicitario</td><td>Estadísticas de uso para mejorar la app</td><td>UE/EE.UU.</td><td><a href="https://policies.google.com/privacy">Ver</a></td></tr>
   <tr><td>Google Maps Platform (Places, Geocoding, Routes)</td><td>Tu ubicación o la dirección que buscas, el texto de búsqueda, origen y destino del Modo Ruta, idioma y dirección IP. Se envía directamente desde tu dispositivo</td><td>Encontrar sitios, reseñas, fotos, horarios, parking y rutas</td><td>EE.UU.</td><td><a href="https://policies.google.com/privacy">Ver</a></td></tr>
   <tr><td>Iniciar sesión con Apple / Google</td><td>Nombre, correo e identificador de cuenta, solo si eliges ese método de acceso</td><td>Iniciar sesión</td><td>EE.UU./Irlanda</td><td><a href="https://policies.google.com/privacy">Ver</a></td></tr>
@@ -267,6 +322,7 @@
   <tr><td>Apple App Store</td><td>Datos de compra y pago. Nunca recibimos los datos de tu tarjeta</td><td>Distribución y pagos en iOS</td><td>EE.UU./Irlanda</td><td><a href="https://www.apple.com/legal/privacy/">Ver</a></td></tr>
   <tr><td>Google Play</td><td>Datos de compra y pago. Nunca recibimos los datos de tu tarjeta</td><td>Distribución y pagos en Android</td><td>EE.UU.</td><td><a href="https://policies.google.com/privacy">Ver</a></td></tr>
 </table>
+<p><strong>Apps de navegación y reservas.</strong> Si pulsas «Cómo llegar», «Llevar la ruta a…» o «Reservar», abrimos otra app o web (Google Maps, Apple Maps, Waze o la web del sitio) con el destino o las paradas. Desde ese momento se aplican sus condiciones y su política de privacidad. Tu app de navegación preferida se guarda solo en el móvil.</p>
 <p>No vendemos ni compartimos tus datos personales con terceros con fines publicitarios.</p>
 
 <h2>6. Exactitud de datos de terceros y limitación de responsabilidad</h2>
@@ -299,9 +355,13 @@
 <h2>9. Períodos de retención de datos</h2>
 <table>
   <tr><th>Tipo de dato</th><th>Período de retención</th></tr>
-  <tr><td>Ubicación</td><td>No se almacena — se procesa en tiempo real y se descarta inmediatamente tras su uso</td></tr>
+  <tr><td>Ubicación (también la posición usada para comprobar una visita)</td><td>No se almacena — se procesa en tiempo real y se descarta inmediatamente tras su uso</td></tr>
+  <tr><td>Visita comprobada (sitio y hora)</td><td>72 horas como máximo; se borra antes si eliminas tu cuenta</td></tr>
+  <tr><td>Votos de Opiniones HopAndEat</td><td>Hasta que borres la cuenta; los totales del sitio no permiten identificarte y se mantienen</td></tr>
+  <tr><td>Identificador de red para límites contra el fraude</td><td>48 horas como máximo</td></tr>
+  <tr><td>Contador semanal de opiniones «He estado»</td><td>8 días como máximo</td></tr>
   <tr><td>Datos de cuenta (nombre, email, proveedor de autenticación, foto)</td><td>Mientras la cuenta esté activa; se elimina en un plazo de 30 días tras solicitar la eliminación de la cuenta</td></tr>
-  <tr><td>Cuenta anónima (uso sin cuenta: identificador aleatorio, fechas de creación y de último uso)</td><td>Se borra automáticamente tras 30 días sin uso, y al crear una cuenta o iniciar sesión</td></tr>
+  <tr><td>Cuenta anónima (uso sin cuenta: identificador aleatorio, fechas de creación y de último uso; si contratas Premium sin cuenta, también los favoritos y el contador de resúmenes IA)</td><td>Sin compras: se borra automáticamente tras 30 días sin uso. Con Premium activo: se conserva mientras siga activo. Con una compra que ha terminado: se borra tras 90 días sin uso. Siempre se borra al crear una cuenta o iniciar sesión, después de pasar la compra y los favoritos a ella</td></tr>
   <tr><td>Estadísticas de uso (Firebase Analytics, solo con tu consentimiento)</td><td>2 meses; el identificador de instancia de tu dispositivo se borra al desactivarlas</td></tr>
   <tr><td>Favoritos y preferencias</td><td>Mientras la cuenta esté activa; se elimina junto con la cuenta</td></tr>
   <tr><td>Listas compartidas (las que creaste; tu pertenencia, nombre de pila, votos, fecha de entrada y última visita en otras)</td><td>Mientras la lista exista y seas miembro; se eliminan al salir, al ser expulsado, si quien la creó la elimina o al eliminar tu cuenta</td></tr>
@@ -327,7 +387,7 @@
 <p><a href="mailto:support@hopandeat.app">support@hopandeat.app</a></p>
 
 <footer>
-  <p>HopAndEat · hopandeat.app · España · v2.3 · Diciembre 2026</p>
+  <p>HopAndEat · hopandeat.app · España · v2.4 · En vigor desde el 15 de diciembre de 2026</p>
 </footer>
 
 </body>
