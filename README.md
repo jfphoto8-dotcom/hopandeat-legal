@@ -7,7 +7,7 @@ Portada, privacidad, términos, borrar cuenta, "Cómo comprobamos" (reviews), ba
 - **`https://hopandeat.app`** → **Firebase Hosting**, proyecto `hopandeat-bd237` (sitio `hopandeat-bd237`, también en `https://hopandeat-bd237.web.app`), desde la migración de diciembre de 2026. Guía y vuelta atrás: `docs/migracion-firebase-hosting.md`.
 - GitHub Pages sigue publicando `main` en `jfphoto8-dotcom.github.io` mientras sea la vuelta atrás. **Fusionar en `main` ya no cambia `hopandeat.app`**: solo lo cambia un deploy de Firebase.
 
-Qué se publica: todos los archivos del commit menos `CNAME`, `_config.yml`, `firebase.json`, `.firebaserc`, `tools/` y `docs/` (`ignore` en `firebase.json`; los mismos salen fuera de Pages por `_config.yml` o por ser archivos de punto). Además:
+Qué se publica: todos los archivos del commit menos `CNAME`, `_config.yml`, `firebase.json`, `.firebaserc`, `tools/`, `docs/` y **cualquier `.md`** (este README incluido), según el `ignore` de `firebase.json`. `tools/deploy-hosting.sh` comprueba la lista real de subida y para si se colara alguno. (GitHub Pages sí servía `/README.md`; en Firebase da 404.) Además:
 - `/l/**` y `/og/l/**` → función `invitePage` (página y tarjeta de invitación con el nombre de la lista).
 - `/privacy`, `/terms`, `/delete-account`, `/reviews`, `/sorteo`, `/index` y `/404` sirven su `.html`, sin redirección, igual que hacía GitHub Pages. **Una página nueva solo tiene URL sin `.html` si se añade aquí** (y a la lista de `tools/check-site.sh`).
 - `.well-known/assetlinks.json` y `.well-known/apple-app-site-association` salen como `application/json`, con 200 y sin redirección. No se renombran ni se mueven nunca: de ellos dependen los enlaces `/l/` de las apps.
@@ -23,7 +23,7 @@ Nunca desde la carpeta de trabajo: puede tener archivos privados (`dashboard.htm
    cd ~/hopandeat-legal
    tools/deploy-hosting.sh            # = origin/main
    ```
-   Baja `origin/main` a una carpeta temporal (`git archive`), para si lleva `dashboard.html` o el PDF, enseña la lista de archivos y pregunta antes de `firebase deploy --only hosting --project hopandeat-bd237`. Solo toca Hosting: ninguna función, regla ni índice.
+   Baja `origin/main` a una carpeta temporal (`git archive`), saca la lista exacta de subida con el propio listador del CLI de Firebase, para si incluye algún `.md`, `dashboard.html`, el PDF, la configuración, `tools/` o `docs/` (o si falta `index.html` o un `.well-known`), te la enseña y pregunta antes de `firebase deploy --only hosting --project hopandeat-bd237`. Solo toca Hosting: ninguna función, regla ni índice.
 3. Comprobar:
    ```bash
    tools/check-site.sh https://hopandeat.app https://hopandeat-bd237.web.app   # ninguna línea con !!

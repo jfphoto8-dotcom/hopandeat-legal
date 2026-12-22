@@ -54,13 +54,13 @@ Quitarlo es seguro hoy mismo: IPv4 sigue yendo a Pages por los A, y quien tiene 
 cd ~/hopandeat-legal
 tools/deploy-hosting.sh origin/firebase-hosting
 ```
-El script baja la rama de GitHub a una carpeta temporal (`git archive`), comprueba que no lleve `dashboard.html` ni el PDF, te enseña la lista de archivos y pregunta antes de ejecutar `firebase deploy --only hosting --project hopandeat-bd237`. No sube nada de tu carpeta de trabajo.
+El script baja la rama de GitHub a una carpeta temporal (`git archive`), saca la lista exacta de subida con el listador del CLI de Firebase, para si incluye algún `.md`, `dashboard.html`, el PDF, la configuración, `tools/` o `docs/`, te enseña la lista y pregunta antes de ejecutar `firebase deploy --only hosting --project hopandeat-bd237`. No sube nada de tu carpeta de trabajo.
 
 Comprueba que `.web.app` es idéntico a lo publicado:
 ```bash
 tools/check-site.sh https://hopandeat.app https://hopandeat-bd237.web.app
 ```
-Solo deben salir con `!!` dos líneas: `apple-app-site-association` (`application/json` en Firebase, mejor que el `octet-stream` de Pages) y `/l/check-site?t=x` (404 en Pages, 200 de `invitePage` en Firebase). Si sale cualquier otra, para.
+Solo deben salir con `!!` tres líneas: `apple-app-site-association` (`application/json` en Firebase, mejor que el `octet-stream` de Pages), `/README.md` (Pages lo sirve; Firebase no publica ningún `.md`, a propósito) y `/l/check-site?t=x` (404 en Pages, 200 de `invitePage` en Firebase). Si sale cualquier otra, para.
 
 ## Paso 3. Añadir el dominio en Firebase, con el certificado antes que el tráfico
 

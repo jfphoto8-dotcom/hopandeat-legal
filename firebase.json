@@ -13,6 +13,7 @@
       "_config.yml",
       "tools/**",
       "docs/**",
+      "**/*.md",
       "dashboard.html",
       "declaration-cryptologie-france.pdf",
       "**/node_modules/**"

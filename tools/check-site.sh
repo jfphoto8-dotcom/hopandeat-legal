@@ -2,9 +2,10 @@
 # Compare every public URL of the site on two hosts: status, content type,
 # redirect and body. Lines marked "!!" differ.
 # Usage: tools/check-site.sh https://hopandeat.app https://hopandeat-bd237.web.app
-# Expected differences: apple-app-site-association is application/json on
-# Firebase (octet-stream on GitHub Pages), and /l/ and /og/l/ pages carry
-# their own host in the tags, so only their status is compared.
+# Expected differences between GitHub Pages and Firebase: apple-app-site-association
+# is application/json on Firebase (octet-stream on Pages), /README.md is not
+# published on Firebase (no .md is), and /l/ is 404 on Pages and 200 from invitePage.
+# /l/ and /og/l/ pages carry their own host in the tags, so only their status is compared.
 set -uo pipefail
 A="${1:?first host}"; B="${2:?second host}"
 TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
@@ -34,5 +35,5 @@ for u in "${URLS[@]}"; do
   [ "$a" = "$b" ] || { m="!!"; diffs=$((diffs+1)); }
   printf '%s %-42s %-38s %s\n' "$m" "$u" "$a" "$b"
 done
-echo "$diffs difference(s). Expected between GitHub Pages and Firebase: apple-app-site-association"
-echo "(content type) and /l/ (404 on Pages, 200 from invitePage on Firebase). Between two Firebase hosts: none."
+echo "$diffs difference(s). Expected between GitHub Pages and Firebase: 3 (apple-app-site-association"
+echo "content type, /README.md 404 on Firebase, /l/ 200 from invitePage). Between two Firebase hosts: none."
