@@ -22,11 +22,12 @@
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="Te han invitado a una lista en HopAndEat">
   <meta property="og:description" content="Únete, añade tus sitios y votad entre todos a dónde ir.">
-  <meta property="og:image" content="https://hopandeat.app/og-invite.png">
+  <meta property="og:image" content="https://hopandeat.app/og-invite-v2.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="HopAndEat: te han invitado a una lista">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://hopandeat.app/og-invite-v2.png">
   <title>HopAndEat</title>
   <style>
     @font-face { font-family: 'Fraunces'; font-weight: 700; font-display: swap; src: url('/fonts/Fraunces_700Bold.ttf') format('truetype'); }
@@ -65,12 +66,8 @@
     }
     .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
     .brand img { width: 34px; height: 34px; border-radius: 9px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25); }
-    /* The app's own wordmark (same image as the Home header), recoloured cream. */
-    .wordmark {
-      display: block; width: 118px; height: 23px; background: var(--cream);
-      -webkit-mask: url('/wordmark.png') center / contain no-repeat;
-      mask: url('/wordmark.png') center / contain no-repeat;
-    }
+    /* The app's own wordmark, light version for the dark header. */
+    .brand img.wordmark { display: block; width: auto; height: 23px; border-radius: 0; box-shadow: none; }
     .avatar svg { width: 55%; height: 55%; }
     .avatar {
       width: 84px; height: 84px; margin: 22px auto 12px;
@@ -146,13 +143,17 @@
     [hidden] { display: none !important; }
     :focus-visible { outline: 2.5px solid var(--caramel); outline-offset: 3px; }
   </style>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
   <header>
     <div class="wrap">
       <a class="brand" href="/" aria-label="HopAndEat">
         <img src="/app-icon.png" alt="" width="34" height="34">
-        <span class="wordmark" aria-hidden="true"></span>
+        <img class="wordmark" src="/wordmark-light.png" alt="" width="141" height="23">
       </a>
       <div class="avatar" id="avatar" aria-hidden="true">·</div>
       <p class="inviter" id="inviter">&nbsp;</p>
