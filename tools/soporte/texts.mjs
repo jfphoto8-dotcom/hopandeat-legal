@@ -4,7 +4,9 @@
 // {link:id|text}  a link: apple, play, privacy, delete
 // **text**  bold
 // Each answer was checked against the app's code on 27 Dec 2026; "badge"
-// marks what only exists from app 1.4.1.
+// marks what only exists from app 1.4.1. "how" and "premium" are the texts of
+// the app's old "Ayuda y FAQ" screen (help.q1/a1/q2/a2, removed from the app on
+// 27 Dec 2026 when Profile > Ayuda started opening this page).
 
 export const LANG_NAMES = {
   es: 'Español', en: 'English', fr: 'Français', de: 'Deutsch', it: 'Italiano', pt: 'Português',
@@ -28,6 +30,8 @@ export const TEXTS = {
     privacy: 'Privacidad',
     terms: 'Términos',
     q: {
+      how: ["¿Cómo funciona HopAndEat?", ["HopAndEat te muestra restaurantes y bares cerca de ti usando tu ubicación. Filtra por tipo de cocina, lee reseñas y descubre nuevos sitios para comer y tomar algo."]],
+      premium: ["¿Qué incluye Premium?", ["Premium incluye todos los sitios cercanos, resúmenes IA (hasta 20 al día), filtros por precio y valoración, radio de hasta 5 km, hasta 5 reseñas por sitio, favoritos agrupados por ciudad, Modo Ruta y parking cercano. Sin Premium ves hasta 5 sitios por búsqueda en un radio de 1 km y 2 reseñas por sitio, y no puedes guardar favoritos."]],
       cancel: ['¿Cómo cancelo Premium?', [
         '**En iPhone:** en la app, {L:tabs.profile} › {L:profile.manageSubscription} (sale mientras tienes Premium). Se abren tus suscripciones de Apple: elige HopAndEat y cancela. También desde los ajustes del iPhone, tocando tu nombre y luego Suscripciones.',
         '**En Android:** en la app, {L:tabs.profile} › {L:profile.manageSubscription}. Se abren tus suscripciones de Google Play: elige HopAndEat y cancela. También desde Google Play, tocando tu foto y luego Pagos y suscripciones.',
@@ -52,6 +56,7 @@ export const TEXTS = {
       location: ['La app no encuentra mi ubicación', [
         'HopAndEat usa tu ubicación solo con la app abierta, para buscar sitios cerca de ti, y no la guarda en nuestros servidores.',
         'Si no ves sitios, activa el permiso de ubicación de HopAndEat en los ajustes del móvil y comprueba que tienes conexión.',
+        "Si hay pocos sitios, con Premium puedes ampliar el radio de búsqueda hasta 5 km.",
         'También puedes buscar sin dar permiso: en {L:tabs.home}, toca la ubicación de arriba y escribe una ciudad o una dirección. Para volver a la tuya, {L:home.useCurrentLocation}.',
         'Más detalles en la {link:privacy|política de privacidad}.',
       ]],
@@ -79,6 +84,8 @@ export const TEXTS = {
     privacy: 'Privacy',
     terms: 'Terms',
     q: {
+      how: ["How does HopAndEat work?", ["HopAndEat shows you restaurants and bars near you using your location. Filter by type of food, read reviews and discover new places to eat and drink."]],
+      premium: ["What's included in Premium?", ["Premium includes every place nearby, AI summaries (up to 20 a day), price and rating filters, a search radius up to 5 km, up to 5 reviews per place, favourites grouped by city, Route Mode and nearby parking. Without Premium you see up to 5 places per search within 1 km and 2 reviews per place, and you can't save favourites."]],
       cancel: ['How do I cancel Premium?', [
         '**On iPhone:** in the app, {L:tabs.profile} › {L:profile.manageSubscription} (shown while you have Premium). Your Apple subscriptions open: choose HopAndEat and cancel. You can also do it in the iPhone Settings, by tapping your name and then Subscriptions.',
         '**On Android:** in the app, {L:tabs.profile} › {L:profile.manageSubscription}. Your Google Play subscriptions open: choose HopAndEat and cancel. You can also do it in Google Play, by tapping your photo and then Payments and subscriptions.',
@@ -103,6 +110,7 @@ export const TEXTS = {
       location: ['The app cannot find my location', [
         'HopAndEat uses your location only while the app is open, to look for places near you, and does not keep it on our servers.',
         'If you see no places, allow location for HopAndEat in your phone settings and check that you are online.',
+        "If there are few places, Premium lets you widen the search radius up to 5 km.",
         'You can also search without giving permission: on {L:tabs.home}, tap the location at the top and type a town or an address. To go back to yours, {L:home.useCurrentLocation}.',
         'More details in the {link:privacy|privacy policy}.',
       ]],
@@ -130,6 +138,8 @@ export const TEXTS = {
     privacy: 'Confidentialité',
     terms: 'Conditions',
     q: {
+      how: ["Comment fonctionne HopAndEat ?", ["HopAndEat vous montre les restaurants et bars près de vous grâce à votre position. Filtrez par type de cuisine, lisez les avis et découvrez de nouveaux lieux où manger et boire un verre."]],
+      premium: ["Qu'est-ce qui est inclus dans Premium ?", ["Premium inclut tous les lieux à proximité, les résumés IA (jusqu'à 20 par jour), les filtres de prix et de note, un rayon jusqu'à 5 km, jusqu'à 5 avis par lieu, les favoris regroupés par ville, le mode Itinéraire et les parkings proches. Sans Premium, vous voyez jusqu'à 5 lieux par recherche dans un rayon de 1 km et 2 avis par lieu, et vous ne pouvez pas enregistrer de favoris."]],
       cancel: ['Comment annuler Premium ?', [
         '**Sur iPhone :** dans l’app, {L:tabs.profile} › {L:profile.manageSubscription} (visible tant que tu as Premium). Tes abonnements Apple s’ouvrent : choisis HopAndEat et annule. Tu peux aussi passer par les réglages de l’iPhone, en touchant ton nom puis Abonnements.',
         '**Sur Android :** dans l’app, {L:tabs.profile} › {L:profile.manageSubscription}. Tes abonnements Google Play s’ouvrent : choisis HopAndEat et annule. Tu peux aussi passer par Google Play, en touchant ta photo puis Paiements et abonnements.',
@@ -154,6 +164,7 @@ export const TEXTS = {
       location: ['L’app ne trouve pas ma position', [
         'HopAndEat utilise ta position seulement quand l’app est ouverte, pour chercher des lieux près de toi, et ne la garde pas sur nos serveurs.',
         'Si tu ne vois aucun lieu, autorise la localisation pour HopAndEat dans les réglages du téléphone et vérifie ta connexion.',
+        "S’il y a peu de lieux, Premium te permet d’élargir le rayon de recherche jusqu’à 5 km.",
         'Tu peux aussi chercher sans autorisation : sur {L:tabs.home}, touche la position en haut et saisis une ville ou une adresse. Pour revenir à la tienne, {L:home.useCurrentLocation}.',
         'Plus de détails dans la {link:privacy|politique de confidentialité}.',
       ]],
@@ -181,6 +192,8 @@ export const TEXTS = {
     privacy: 'Datenschutz',
     terms: 'Bedingungen',
     q: {
+      how: ["Wie funktioniert HopAndEat?", ["HopAndEat zeigt dir anhand deines Standorts Restaurants und Bars in deiner Nähe. Filtere nach Küche, lies Bewertungen und entdecke neue Orte zum Essen und Trinken."]],
+      premium: ["Was ist in Premium enthalten?", ["Premium umfasst alle Orte in der Nähe, KI-Zusammenfassungen (bis zu 20 pro Tag), Preis- und Bewertungsfilter, einen Umkreis bis 5 km, bis zu 5 Bewertungen pro Ort, nach Stadt gruppierte Favoriten, den Routenmodus und Parkplätze in der Nähe. Ohne Premium siehst du bis zu 5 Orte pro Suche im Umkreis von 1 km und 2 Bewertungen pro Ort und kannst keine Favoriten speichern."]],
       cancel: ['Wie kündige ich Premium?', [
         '**Auf dem iPhone:** in der App {L:tabs.profile} › {L:profile.manageSubscription} (sichtbar, solange du Premium hast). Deine Apple-Abos öffnen sich: Wähle HopAndEat und kündige. Das geht auch in den iPhone-Einstellungen, über deinen Namen und dann Abonnements.',
         '**Auf Android:** in der App {L:tabs.profile} › {L:profile.manageSubscription}. Deine Google-Play-Abos öffnen sich: Wähle HopAndEat und kündige. Das geht auch in Google Play, über dein Foto und dann Zahlungen und Abos.',
@@ -205,6 +218,7 @@ export const TEXTS = {
       location: ['Die App findet meinen Standort nicht', [
         'HopAndEat nutzt deinen Standort nur, während die App geöffnet ist, um Orte in deiner Nähe zu suchen, und speichert ihn nicht auf unseren Servern.',
         'Wenn du keine Orte siehst, erlaube HopAndEat den Standortzugriff in den Einstellungen des Handys und prüfe deine Verbindung.',
+        "Gibt es nur wenige Orte, kannst du mit Premium den Suchradius auf bis zu 5 km erweitern.",
         'Du kannst auch ohne Freigabe suchen: Tippe auf {L:tabs.home} oben auf den Standort und gib eine Stadt oder eine Adresse ein. Zurück zu deinem: {L:home.useCurrentLocation}.',
         'Mehr dazu in der {link:privacy|Datenschutzerklärung}.',
       ]],
@@ -232,6 +246,8 @@ export const TEXTS = {
     privacy: 'Privacy',
     terms: 'Termini',
     q: {
+      how: ["Come funziona HopAndEat?", ["HopAndEat ti mostra ristoranti e bar vicino a te usando la tua posizione. Filtra per tipo di cucina, leggi le recensioni e scopri nuovi locali dove mangiare e bere qualcosa."]],
+      premium: ["Cosa include Premium?", ["Premium include tutti i locali vicini, riepiloghi IA (fino a 20 al giorno), filtri per prezzo e valutazione, raggio fino a 5 km, fino a 5 recensioni per locale, preferiti raggruppati per città, modalità Percorso e parcheggi vicini. Senza Premium vedi fino a 5 locali per ricerca entro 1 km e 2 recensioni per locale, e non puoi salvare preferiti."]],
       cancel: ['Come annullo Premium?', [
         '**Su iPhone:** nell’app, {L:tabs.profile} › {L:profile.manageSubscription} (compare finché hai Premium). Si aprono i tuoi abbonamenti Apple: scegli HopAndEat e annulla. Puoi farlo anche dalle Impostazioni dell’iPhone, toccando il tuo nome e poi Abbonamenti.',
         '**Su Android:** nell’app, {L:tabs.profile} › {L:profile.manageSubscription}. Si aprono i tuoi abbonamenti Google Play: scegli HopAndEat e annulla. Puoi farlo anche da Google Play, toccando la tua foto e poi Pagamenti e abbonamenti.',
@@ -256,6 +272,7 @@ export const TEXTS = {
       location: ['L’app non trova la mia posizione', [
         'HopAndEat usa la tua posizione solo quando l’app è aperta, per cercare locali vicino a te, e non la conserva sui nostri server.',
         'Se non vedi locali, consenti la posizione a HopAndEat nelle impostazioni del telefono e controlla la connessione.',
+        "Se ci sono pochi locali, con Premium puoi ampliare il raggio di ricerca fino a 5 km.",
         'Puoi cercare anche senza dare il permesso: in {L:tabs.home}, tocca la posizione in alto e scrivi una città o un indirizzo. Per tornare alla tua, {L:home.useCurrentLocation}.',
         'Più dettagli nell’{link:privacy|informativa sulla privacy}.',
       ]],
@@ -283,6 +300,8 @@ export const TEXTS = {
     privacy: 'Privacidade',
     terms: 'Termos',
     q: {
+      how: ["Como funciona o HopAndEat?", ["A HopAndEat mostra-te restaurantes e bares perto de ti usando a tua localização. Filtra por tipo de cozinha, lê avaliações e descobre novos locais para comer e beber."]],
+      premium: ["O que inclui o Premium?", ["O Premium inclui todos os locais próximos, resumos IA (até 20 por dia), filtros de preço e classificação, raio até 5 km, até 5 avaliações por local, favoritos agrupados por cidade, Modo Rota e estacionamento próximo. Sem Premium vês até 5 locais por pesquisa num raio de 1 km e 2 avaliações por local, e não podes guardar favoritos."]],
       cancel: ['Como cancelo o Premium?', [
         '**No iPhone:** na app, {L:tabs.profile} › {L:profile.manageSubscription} (aparece enquanto tens Premium). Abrem-se as tuas subscrições da Apple: escolhe HopAndEat e cancela. Também nas Definições do iPhone, tocando no teu nome e depois em Subscrições.',
         '**No Android:** na app, {L:tabs.profile} › {L:profile.manageSubscription}. Abrem-se as tuas subscrições do Google Play: escolhe HopAndEat e cancela. Também no Google Play, tocando na tua foto e depois em Pagamentos e subscrições.',
@@ -307,6 +326,7 @@ export const TEXTS = {
       location: ['A app não encontra a minha localização', [
         'A HopAndEat usa a tua localização só com a app aberta, para procurar sítios perto de ti, e não a guarda nos nossos servidores.',
         'Se não vês sítios, permite a localização à HopAndEat nas definições do telemóvel e confirma que tens ligação.',
+        "Se houver poucos sítios, com o Premium podes alargar o raio de pesquisa até 5 km.",
         'Também podes procurar sem dar permissão: em {L:tabs.home}, toca na localização lá em cima e escreve uma cidade ou uma morada. Para voltar à tua, {L:home.useCurrentLocation}.',
         'Mais detalhes na {link:privacy|política de privacidade}.',
       ]],
@@ -334,6 +354,8 @@ export const TEXTS = {
     privacy: 'Privacy',
     terms: 'Voorwaarden',
     q: {
+      how: ["Hoe werkt HopAndEat?", ["HopAndEat toont restaurants en bars bij jou in de buurt op basis van je locatie. Filter op soort keuken, lees recensies en ontdek nieuwe plekken om te eten en iets te drinken."]],
+      premium: ["Wat zit er in Premium?", ["Premium omvat alle plekken in de buurt, AI-samenvattingen (tot 20 per dag), filters op prijs en beoordeling, een straal tot 5 km, tot 5 recensies per plek, favorieten gegroepeerd per stad, Routemodus en parkeren in de buurt. Zonder Premium zie je tot 5 plekken per zoekopdracht binnen 1 km en 2 recensies per plek, en kun je geen favorieten opslaan."]],
       cancel: ['Hoe zeg ik Premium op?', [
         '**Op iPhone:** in de app, {L:tabs.profile} › {L:profile.manageSubscription} (zichtbaar zolang je Premium hebt). Je Apple-abonnementen gaan open: kies HopAndEat en zeg op. Het kan ook via de iPhone-instellingen: tik op je naam en dan op Abonnementen.',
         '**Op Android:** in de app, {L:tabs.profile} › {L:profile.manageSubscription}. Je Google Play-abonnementen gaan open: kies HopAndEat en zeg op. Het kan ook via Google Play: tik op je foto en dan op Betalingen en abonnementen.',
@@ -358,6 +380,7 @@ export const TEXTS = {
       location: ['De app vindt mijn locatie niet', [
         'HopAndEat gebruikt je locatie alleen terwijl de app open is, om plekken bij jou in de buurt te zoeken, en bewaart hem niet op onze servers.',
         'Zie je geen plekken, geef HopAndEat dan toegang tot je locatie in de instellingen van je telefoon en controleer je verbinding.',
+        "Zijn er weinig plekken, dan kun je met Premium de zoekstraal vergroten tot 5 km.",
         'Je kunt ook zonder toestemming zoeken: tik op {L:tabs.home} bovenaan op de locatie en typ een plaats of een adres. Terug naar die van jou: {L:home.useCurrentLocation}.',
         'Meer details in het {link:privacy|privacybeleid}.',
       ]],
@@ -385,6 +408,8 @@ export const TEXTS = {
     privacy: 'Personvern',
     terms: 'Vilkår',
     q: {
+      how: ["Hvordan fungerer HopAndEat?", ["HopAndEat viser deg restauranter og barer i nærheten ved hjelp av posisjonen din. Filtrer på type mat, les anmeldelser og oppdag nye steder å spise og drikke."]],
+      premium: ["Hva inkluderer Premium?", ["Premium inkluderer alle steder i nærheten, KI-sammendrag (opptil 20 om dagen), filtre for pris og vurdering, radius opptil 5 km, opptil 5 anmeldelser per sted, favoritter gruppert etter by, rutemodus og parkering i nærheten. Uten Premium ser du opptil 5 steder per søk innen 1 km og 2 anmeldelser per sted, og du kan ikke lagre favoritter."]],
       cancel: ['Hvordan sier jeg opp Premium?', [
         '**På iPhone:** i appen, {L:tabs.profile} › {L:profile.manageSubscription} (vises mens du har Premium). Apple-abonnementene dine åpnes: velg HopAndEat og si opp. Du kan også gjøre det i iPhone-innstillingene ved å trykke på navnet ditt og så Abonnementer.',
         '**På Android:** i appen, {L:tabs.profile} › {L:profile.manageSubscription}. Google Play-abonnementene dine åpnes: velg HopAndEat og si opp. Du kan også gjøre det i Google Play ved å trykke på bildet ditt og så Betalinger og abonnementer.',
@@ -409,6 +434,7 @@ export const TEXTS = {
       location: ['Appen finner ikke posisjonen min', [
         'HopAndEat bruker posisjonen din bare mens appen er åpen, for å finne steder nær deg, og lagrer den ikke på serverne våre.',
         'Ser du ingen steder, gi HopAndEat tilgang til posisjon i innstillingene på telefonen og sjekk at du er på nett.',
+        "Er det få steder, kan du med Premium utvide søkeradiusen til opptil 5 km.",
         'Du kan også søke uten å gi tillatelse: på {L:tabs.home}, trykk på posisjonen øverst og skriv en by eller en adresse. For å gå tilbake til din egen: {L:home.useCurrentLocation}.',
         'Mer om dette i {link:privacy|personvernerklæringen}.',
       ]],
@@ -436,6 +462,8 @@ export const TEXTS = {
     privacy: 'Integritet',
     terms: 'Villkor',
     q: {
+      how: ["Hur fungerar HopAndEat?", ["HopAndEat visar restauranger och barer nära dig med hjälp av din plats. Filtrera på typ av mat, läs recensioner och upptäck nya ställen att äta och dricka på."]],
+      premium: ["Vad ingår i Premium?", ["Premium omfattar alla ställen i närheten, AI-sammanfattningar (upp till 20 per dag), filter för pris och betyg, radie upp till 5 km, upp till 5 recensioner per ställe, favoriter grupperade efter stad, ruttläge och parkering i närheten. Utan Premium ser du upp till 5 ställen per sökning inom 1 km och 2 recensioner per ställe, och du kan inte spara favoriter."]],
       cancel: ['Hur avslutar jag Premium?', [
         '**På iPhone:** i appen, {L:tabs.profile} › {L:profile.manageSubscription} (syns medan du har Premium). Dina Apple-prenumerationer öppnas: välj HopAndEat och avsluta. Det går också i iPhone-inställningarna, genom att trycka på ditt namn och sedan Prenumerationer.',
         '**På Android:** i appen, {L:tabs.profile} › {L:profile.manageSubscription}. Dina Google Play-prenumerationer öppnas: välj HopAndEat och avsluta. Det går också i Google Play, genom att trycka på din bild och sedan Betalningar och prenumerationer.',
@@ -460,6 +488,7 @@ export const TEXTS = {
       location: ['Appen hittar inte min plats', [
         'HopAndEat använder din plats bara när appen är öppen, för att hitta ställen nära dig, och sparar den inte på våra servrar.',
         'Ser du inga ställen, ge HopAndEat tillgång till platsen i telefonens inställningar och kontrollera att du är uppkopplad.',
+        "Finns det få ställen kan du med Premium utöka sökradien till upp till 5 km.",
         'Du kan också söka utan att ge tillstånd: på {L:tabs.home}, tryck på platsen högst upp och skriv en ort eller en adress. För att gå tillbaka till din egen: {L:home.useCurrentLocation}.',
         'Mer om detta i {link:privacy|integritetspolicyn}.',
       ]],
@@ -487,6 +516,8 @@ export const TEXTS = {
     privacy: 'Privatliv',
     terms: 'Vilkår',
     q: {
+      how: ["Hvordan fungerer HopAndEat?", ["HopAndEat viser dig restauranter og barer i nærheden ved hjælp af din placering. Filtrer efter type mad, læs anmeldelser, og opdag nye steder at spise og drikke."]],
+      premium: ["Hvad indeholder Premium?", ["Premium omfatter alle steder i nærheden, AI-resuméer (op til 20 om dagen), filtre for pris og bedømmelse, radius op til 5 km, op til 5 anmeldelser pr. sted, favoritter grupperet efter by, rutetilstand og parkering i nærheden. Uden Premium ser du op til 5 steder pr. søgning inden for 1 km og 2 anmeldelser pr. sted, og du kan ikke gemme favoritter."]],
       cancel: ['Hvordan opsiger jeg Premium?', [
         '**På iPhone:** i appen, {L:tabs.profile} › {L:profile.manageSubscription} (vises, mens du har Premium). Dine Apple-abonnementer åbner: vælg HopAndEat og opsig. Du kan også gøre det i iPhone-indstillingerne ved at trykke på dit navn og så Abonnementer.',
         '**På Android:** i appen, {L:tabs.profile} › {L:profile.manageSubscription}. Dine Google Play-abonnementer åbner: vælg HopAndEat og opsig. Du kan også gøre det i Google Play ved at trykke på dit billede og så Betalinger og abonnementer.',
@@ -511,6 +542,7 @@ export const TEXTS = {
       location: ['Appen kan ikke finde min placering', [
         'HopAndEat bruger kun din placering, mens appen er åben, til at finde steder nær dig, og gemmer den ikke på vores servere.',
         'Ser du ingen steder, så giv HopAndEat adgang til placering i telefonens indstillinger og tjek, at du er online.',
+        "Er der få steder, kan du med Premium udvide søgeradiussen til op til 5 km.",
         'Du kan også søge uden at give tilladelse: på {L:tabs.home}, tryk på placeringen øverst og skriv en by eller en adresse. For at gå tilbage til din egen: {L:home.useCurrentLocation}.',
         'Mere om det i {link:privacy|privatlivspolitikken}.',
       ]],
@@ -538,6 +570,8 @@ export const TEXTS = {
     privacy: 'Tietosuoja',
     terms: 'Ehdot',
     q: {
+      how: ["Miten HopAndEat toimii?", ["HopAndEat näyttää lähelläsi olevat ravintolat ja baarit sijaintisi avulla. Suodata ruokatyypin mukaan, lue arvosteluja ja löydä uusia paikkoja syödä ja juoda."]],
+      premium: ["Mitä Premium sisältää?", ["Premium sisältää kaikki lähellä olevat paikat, tekoälyn yhteenvedot (enintään 20 päivässä), hinta- ja arvostelusuodattimet, enintään 5 km:n säteen, enintään 5 arvostelua paikkaa kohden, kaupungeittain ryhmitellyt suosikit, Reittitilan ja lähellä olevan pysäköinnin. Ilman Premiumia näet enintään 5 paikkaa haulla 1 km:n säteellä ja 2 arvostelua paikkaa kohden, etkä voi tallentaa suosikkeja."]],
       cancel: ['Miten peruutan Premiumin?', [
         '**iPhonessa:** sovelluksessa {L:tabs.profile} › {L:profile.manageSubscription} (näkyy, kun sinulla on Premium). Applen tilauksesi aukeavat: valitse HopAndEat ja peruuta. Voit tehdä sen myös iPhonen asetuksissa napauttamalla nimeäsi ja sitten Tilaukset.',
         '**Androidissa:** sovelluksessa {L:tabs.profile} › {L:profile.manageSubscription}. Google Playn tilauksesi aukeavat: valitse HopAndEat ja peruuta. Voit tehdä sen myös Google Playssa napauttamalla kuvaasi ja sitten Maksut ja tilaukset.',
@@ -562,6 +596,7 @@ export const TEXTS = {
       location: ['Sovellus ei löydä sijaintiani', [
         'HopAndEat käyttää sijaintiasi vain sovelluksen ollessa auki, etsiäkseen paikkoja lähelläsi, eikä tallenna sitä palvelimillemme.',
         'Jos et näe paikkoja, salli HopAndEatille sijainti puhelimen asetuksissa ja tarkista verkkoyhteys.',
+        "Jos paikkoja on vähän, Premiumilla voit laajentaa hakusädettä jopa 5 kilometriin.",
         'Voit hakea myös ilman lupaa: napauta {L:tabs.home}-näkymässä ylhäällä olevaa sijaintia ja kirjoita kaupunki tai osoite. Omaan sijaintiisi palaat valinnalla {L:home.useCurrentLocation}.',
         'Lisätietoja {link:privacy|tietosuojaselosteessa}.',
       ]],
@@ -589,6 +624,8 @@ export const TEXTS = {
     privacy: 'Persónuvernd',
     terms: 'Skilmálar',
     q: {
+      how: ["Hvernig virkar HopAndEat?", ["HopAndEat sýnir þér veitingastaði og bari nálægt þér út frá staðsetningu þinni. Síaðu eftir tegund matar, lestu umsagnir og uppgötvaðu nýja staði til að borða og drekka."]],
+      premium: ["Hvað er innifalið í Premium?", ["Premium inniheldur alla staði í nágrenninu, gervigreindarsamantektir (allt að 20 á dag), síur fyrir verð og einkunn, radíus allt að 5 km, allt að 5 umsagnir á stað, eftirlæti flokkað eftir borg, leiðarham og bílastæði í nágrenninu. Án Premium sérðu allt að 5 staði í hverri leit innan 1 km og 2 umsagnir á stað, og þú getur ekki vistað eftirlæti."]],
       cancel: ['Hvernig segi ég upp Premium?', [
         '**Á iPhone:** í appinu, {L:tabs.profile} › {L:profile.manageSubscription} (sést á meðan þú ert með Premium). Apple-áskriftirnar þínar opnast: veldu HopAndEat og segðu upp. Þú getur líka gert það í stillingum iPhone með því að ýta á nafnið þitt og svo Áskriftir.',
         '**Á Android:** í appinu, {L:tabs.profile} › {L:profile.manageSubscription}. Google Play-áskriftirnar þínar opnast: veldu HopAndEat og segðu upp. Þú getur líka gert það í Google Play með því að ýta á myndina þína og svo Greiðslur og áskriftir.',
@@ -613,6 +650,7 @@ export const TEXTS = {
       location: ['Appið finnur ekki staðsetninguna mína', [
         'HopAndEat notar staðsetninguna þína aðeins á meðan appið er opið, til að finna staði nálægt þér, og geymir hana ekki á netþjónum okkar.',
         'Ef þú sérð enga staði skaltu leyfa HopAndEat aðgang að staðsetningu í stillingum símans og athuga nettenginguna.',
+        "Ef fáir staðir eru í boði geturðu stækkað leitarradíusinn upp í 5 km með Premium.",
         'Þú getur líka leitað án leyfis: á {L:tabs.home}, ýttu á staðsetninguna efst og skrifaðu bæ eða heimilisfang. Til að fara aftur í þína: {L:home.useCurrentLocation}.',
         'Nánar í {link:privacy|persónuverndarstefnunni}.',
       ]],
@@ -640,6 +678,8 @@ export const TEXTS = {
     privacy: 'Конфиденциальность',
     terms: 'Условия',
     q: {
+      how: ["Как работает HopAndEat?", ["HopAndEat показывает рестораны и бары рядом с вами по вашему местоположению. Фильтруйте по типу кухни, читайте отзывы и находите новые места, где поесть и выпить."]],
+      premium: ["Что включено в Premium?", ["Premium включает все места поблизости, ИИ-сводки (до 20 в день), фильтры по цене и рейтингу, радиус до 5 км, до 5 отзывов на место, избранное по городам, режим маршрута и парковки рядом. Без Premium вы видите до 5 мест за поиск в радиусе 1 км и 2 отзыва на место и не можете сохранять избранное."]],
       cancel: ['Как отменить Premium?', [
         '**На iPhone:** в приложении {L:tabs.profile} › {L:profile.manageSubscription} (видно, пока у вас есть Premium). Откроются ваши подписки Apple: выберите HopAndEat и отмените. Это можно сделать и в настройках iPhone: нажмите на своё имя, затем «Подписки».',
         '**На Android:** в приложении {L:tabs.profile} › {L:profile.manageSubscription}. Откроются ваши подписки Google Play: выберите HopAndEat и отмените. Это можно сделать и в Google Play: нажмите на своё фото, затем «Платежи и подписки».',
@@ -664,6 +704,7 @@ export const TEXTS = {
       location: ['Приложение не находит моё местоположение', [
         'HopAndEat использует ваше местоположение, только пока приложение открыто, чтобы искать заведения рядом, и не хранит его на наших серверах.',
         'Если заведений не видно, разрешите HopAndEat доступ к геопозиции в настройках телефона и проверьте подключение к интернету.',
+        "Если заведений мало, с Premium можно расширить радиус поиска до 5 км.",
         'Искать можно и без разрешения: на экране {L:tabs.home} нажмите на местоположение вверху и введите город или адрес. Чтобы вернуться к своему, нажмите {L:home.useCurrentLocation}.',
         'Подробнее — в {link:privacy|политике конфиденциальности}.',
       ]],
@@ -691,6 +732,8 @@ export const TEXTS = {
     privacy: 'الخصوصية',
     terms: 'الشروط',
     q: {
+      how: ["كيف يعمل HopAndEat؟", ["يعرض لك HopAndEat المطاعم والحانات القريبة منك باستخدام موقعك. صفِّ حسب نوع الطعام، واقرأ التقييمات، واكتشف أماكن جديدة للأكل والشرب."]],
+      premium: ["ماذا يتضمن بريميوم؟", ["يشمل Premium كل الأماكن القريبة، وملخصات الذكاء الاصطناعي (حتى 20 يوميًا)، وفلاتر السعر والتقييم، ونطاقًا يصل إلى 5 كم، وحتى 5 تقييمات لكل مكان، والمفضلة مجمّعة حسب المدينة، ووضع المسار، والمواقف القريبة. بدون Premium ترى حتى 5 أماكن في كل بحث ضمن 1 كم وتقييمين لكل مكان، ولا يمكنك حفظ المفضلة."]],
       cancel: ['كيف ألغي Premium؟', [
         '**على iPhone:** في التطبيق، {L:tabs.profile} › {L:profile.manageSubscription} (يظهر ما دام لديك Premium). تُفتح اشتراكاتك في Apple: اختر HopAndEat وألغِ الاشتراك. يمكنك ذلك أيضًا من إعدادات iPhone بالنقر على اسمك ثم الاشتراكات.',
         '**على Android:** في التطبيق، {L:tabs.profile} › {L:profile.manageSubscription}. تُفتح اشتراكاتك في Google Play: اختر HopAndEat وألغِ الاشتراك. يمكنك ذلك أيضًا من Google Play بالنقر على صورتك ثم الدفعات والاشتراكات.',
@@ -715,6 +758,7 @@ export const TEXTS = {
       location: ['التطبيق لا يجد موقعي', [
         'يستخدم HopAndEat موقعك فقط والتطبيق مفتوح، للبحث عن أماكن قريبة منك، ولا يحفظه على خوادمنا.',
         'إن لم تظهر أماكن، فاسمح لـ HopAndEat بالوصول إلى الموقع من إعدادات الهاتف وتحقق من الاتصال بالإنترنت.',
+        "إن كانت الأماكن قليلة، يمكنك مع Premium توسيع نطاق البحث حتى 5 كم.",
         'يمكنك البحث أيضًا من دون إذن: في {L:tabs.home} انقر على الموقع في الأعلى واكتب مدينة أو عنوانًا. وللعودة إلى موقعك: {L:home.useCurrentLocation}.',
         'تفاصيل أكثر في {link:privacy|سياسة الخصوصية}.',
       ]],
@@ -742,6 +786,8 @@ export const TEXTS = {
     privacy: 'プライバシー',
     terms: '利用規約',
     q: {
+      how: ["HopAndEatはどのように使いますか？", ["HopAndEat は位置情報を使って近くのレストランやバーを表示します。料理の種類で絞り込み、レビューを読んで、新しいお店を見つけましょう。"]],
+      premium: ["Premiumには何が含まれますか？", ["Premium には、近くのすべてのお店、AI要約(1日20件まで)、価格と評価のフィルター、最大5kmの検索範囲、1店舗につき最大5件のレビュー、都市別のお気に入り、ルートモード、周辺の駐車場が含まれます。Premium なしでは、1km以内で1回の検索につき最大5件のお店と1店舗につき2件のレビューが表示され、お気に入りは保存できません。"]],
       cancel: ['Premium を解約するには？', [
         '**iPhone：** アプリで {L:tabs.profile} › {L:profile.manageSubscription}（Premium 利用中に表示されます）。Apple のサブスクリプションが開くので、HopAndEat を選んで解約します。iPhone の設定で自分の名前をタップし、「サブスクリプション」からも解約できます。',
         '**Android：** アプリで {L:tabs.profile} › {L:profile.manageSubscription}。Google Play の定期購入が開くので、HopAndEat を選んで解約します。Google Play で自分の写真をタップし、「お支払いと定期購入」からも解約できます。',
@@ -766,6 +812,7 @@ export const TEXTS = {
       location: ['位置情報が見つからない', [
         'HopAndEat は、アプリを開いている間だけ近くのお店を探すために位置情報を使い、私たちのサーバーには保存しません。',
         'お店が表示されない場合は、スマートフォンの設定で HopAndEat の位置情報を許可し、インターネット接続を確認してください。',
+        "お店が少ない場合は、Premium で検索範囲を最大 5 km まで広げられます。",
         '許可しなくても検索できます。{L:tabs.home} で上部の場所をタップし、市町村名や住所を入力してください。現在地に戻すには {L:home.useCurrentLocation}。',
         '詳しくは{link:privacy|プライバシーポリシー}をご覧ください。',
       ]],
@@ -793,6 +840,8 @@ export const TEXTS = {
     privacy: '개인정보',
     terms: '약관',
     q: {
+      how: ["HopAndEat은 어떻게 작동하나요?", ["HopAndEat는 위치 정보를 사용해 주변 음식점과 바를 보여 줍니다. 음식 종류로 필터링하고, 리뷰를 읽고, 먹고 마실 새로운 장소를 찾아보세요."]],
+      premium: ["Premium에는 무엇이 포함되나요?", ["Premium에는 주변의 모든 장소, AI 요약(하루 최대 20개), 가격·평점 필터, 최대 5km 검색 반경, 장소당 최대 5개 리뷰, 도시별 즐겨찾기, 경로 모드, 근처 주차장이 포함됩니다. Premium 없이는 검색당 1km 이내 최대 5곳과 장소당 리뷰 2개를 볼 수 있으며 즐겨찾기는 저장할 수 없습니다."]],
       cancel: ['Premium은 어떻게 해지하나요?', [
         '**iPhone:** 앱에서 {L:tabs.profile} › {L:profile.manageSubscription} (Premium 이용 중에 보여요). Apple 구독 화면이 열리면 HopAndEat을 골라 해지하세요. iPhone 설정에서 이름을 누른 뒤 구독에서도 할 수 있어요.',
         '**Android:** 앱에서 {L:tabs.profile} › {L:profile.manageSubscription}. Google Play 정기 결제 화면이 열리면 HopAndEat을 골라 해지하세요. Google Play에서 프로필 사진을 누른 뒤 결제 및 정기 결제에서도 할 수 있어요.',
@@ -817,6 +866,7 @@ export const TEXTS = {
       location: ['앱이 내 위치를 찾지 못해요', [
         'HopAndEat은 앱이 열려 있을 때만 주변 장소를 찾기 위해 위치를 사용하고, 저희 서버에 저장하지 않아요.',
         '장소가 보이지 않으면 휴대폰 설정에서 HopAndEat의 위치 권한을 허용하고 인터넷 연결을 확인하세요.',
+        "장소가 적다면 Premium으로 검색 반경을 최대 5km까지 넓힐 수 있어요.",
         '권한 없이도 검색할 수 있어요. {L:tabs.home}에서 위쪽의 위치를 누르고 도시나 주소를 입력하세요. 내 위치로 돌아가려면 {L:home.useCurrentLocation}.',
         '자세한 내용은 {link:privacy|개인정보 처리방침}에 있어요.',
       ]],
@@ -844,6 +894,8 @@ export const TEXTS = {
     privacy: '隐私',
     terms: '条款',
     q: {
+      how: ["HopAndEat 是如何运作的?", ["HopAndEat 根据你的位置显示附近的餐厅和酒吧。按菜系筛选、阅读评价,发现吃喝的新去处。"]],
+      premium: ["Premium 包含哪些内容?", ["Premium 包括附近所有地点、AI 摘要(每天最多 20 次)、价格和评分筛选、最大 5 公里搜索半径、每个地点最多 5 条评价、按城市分组的收藏、路线模式和附近停车场。没有 Premium 时,每次搜索可查看 1 公里内最多 5 个地点,每个地点 2 条评价,且无法保存收藏。"]],
       cancel: ['如何取消 Premium？', [
         '**iPhone：** 在应用中前往 {L:tabs.profile} › {L:profile.manageSubscription}（拥有 Premium 时显示）。会打开你的 Apple 订阅：选择 HopAndEat 并取消。也可以在 iPhone 设置中点按你的名字，再进入“订阅”。',
         '**Android：** 在应用中前往 {L:tabs.profile} › {L:profile.manageSubscription}。会打开你的 Google Play 订阅：选择 HopAndEat 并取消。也可以在 Google Play 中点按你的头像，再进入“付款和订阅”。',
@@ -868,6 +920,7 @@ export const TEXTS = {
       location: ['应用找不到我的位置', [
         'HopAndEat 只在应用打开时使用你的位置，用来查找附近的地方，并且不会保存在我们的服务器上。',
         '如果看不到任何地方，请在手机设置中允许 HopAndEat 使用位置，并检查网络连接。',
+        "如果附近地方不多，Premium 可以把搜索半径扩大到 5 公里。",
         '不授权也可以搜索：在 {L:tabs.home} 点按顶部的位置，输入城市或地址。要回到你的位置，点按 {L:home.useCurrentLocation}。',
         '详情请见{link:privacy|隐私政策}。',
       ]],
@@ -895,6 +948,8 @@ export const TEXTS = {
     privacy: '隱私權',
     terms: '條款',
     q: {
+      how: ["HopAndEat 是如何運作的?", ["HopAndEat 依據你的位置顯示附近的餐廳和酒吧。依料理類型篩選、閱讀評論,發現吃喝的新去處。"]],
+      premium: ["Premium 包含哪些內容?", ["Premium 包含附近所有地點、AI 摘要(每天最多 20 次)、價格和評分篩選、最大 5 公里搜尋半徑、每個地點最多 5 則評論、依城市分組的收藏、路線模式和附近停車場。沒有 Premium 時,每次搜尋可查看 1 公里內最多 5 個地點,每個地點 2 則評論,且無法儲存收藏。"]],
       cancel: ['如何取消 Premium？', [
         '**iPhone：** 在 App 中前往 {L:tabs.profile} › {L:profile.manageSubscription}（擁有 Premium 時才會顯示）。會開啟你的 Apple 訂閱：選擇 HopAndEat 並取消。也可以在 iPhone 設定中點一下你的名字，再進入「訂閱項目」。',
         '**Android：** 在 App 中前往 {L:tabs.profile} › {L:profile.manageSubscription}。會開啟你的 Google Play 訂閱：選擇 HopAndEat 並取消。也可以在 Google Play 中點一下你的大頭貼，再進入「付款和訂閱」。',
@@ -919,6 +974,7 @@ export const TEXTS = {
       location: ['App 找不到我的位置', [
         'HopAndEat 只在 App 開啟時使用你的位置，用來尋找附近的地方，而且不會儲存在我們的伺服器上。',
         '如果看不到任何地方，請在手機設定中允許 HopAndEat 使用位置，並確認網路連線。',
+        "如果附近的地方不多，Premium 可以把搜尋半徑擴大到 5 公里。",
         '不授權也可以搜尋：在 {L:tabs.home} 點一下上方的位置，輸入城市或地址。要回到你的位置，點一下 {L:home.useCurrentLocation}。',
         '詳情請見{link:privacy|隱私權政策}。',
       ]],
@@ -946,6 +1002,8 @@ export const TEXTS = {
     privacy: 'ความเป็นส่วนตัว',
     terms: 'ข้อกำหนด',
     q: {
+      how: ["HopAndEat ทำงานอย่างไร?", ["HopAndEat แสดงร้านอาหารและบาร์ใกล้คุณโดยใช้ตำแหน่งของคุณ กรองตามประเภทอาหาร อ่านรีวิว และค้นพบที่กินดื่มแห่งใหม่"]],
+      premium: ["Premium มีอะไรบ้าง?", ["Premium รวมทุกสถานที่ใกล้เคียง สรุปด้วย AI (สูงสุด 20 ครั้งต่อวัน) ตัวกรองราคาและคะแนน รัศมีสูงสุด 5 กม. สูงสุด 5 รีวิวต่อสถานที่ รายการโปรดจัดกลุ่มตามเมือง โหมดเส้นทาง และที่จอดรถใกล้เคียง หากไม่มี Premium คุณจะเห็นสูงสุด 5 แห่งต่อการค้นหาในรัศมี 1 กม. และ 2 รีวิวต่อสถานที่ และไม่สามารถบันทึกรายการโปรดได้"]],
       cancel: ['ยกเลิก Premium อย่างไร', [
         '**บน iPhone:** ในแอป ไปที่ {L:tabs.profile} › {L:profile.manageSubscription} (จะแสดงเมื่อคุณมี Premium) ระบบจะเปิดการสมัครสมาชิกของ Apple ให้เลือก HopAndEat แล้วยกเลิก หรือทำได้ในการตั้งค่าของ iPhone โดยแตะชื่อของคุณ แล้วเลือกการสมัครสมาชิก',
         '**บน Android:** ในแอป ไปที่ {L:tabs.profile} › {L:profile.manageSubscription} ระบบจะเปิดการสมัครใช้บริการของ Google Play ให้เลือก HopAndEat แล้วยกเลิก หรือทำได้ใน Google Play โดยแตะรูปโปรไฟล์ แล้วเลือกการชำระเงินและการสมัครใช้บริการ',
@@ -970,6 +1028,7 @@ export const TEXTS = {
       location: ['แอปหาตำแหน่งของฉันไม่เจอ', [
         'HopAndEat ใช้ตำแหน่งของคุณเฉพาะตอนที่เปิดแอปอยู่ เพื่อค้นหาร้านใกล้คุณ และไม่เก็บไว้บนเซิร์ฟเวอร์ของเรา',
         'ถ้าไม่เห็นร้านใดเลย ให้อนุญาตตำแหน่งสำหรับ HopAndEat ในการตั้งค่าของโทรศัพท์ และตรวจสอบการเชื่อมต่ออินเทอร์เน็ต',
+        "ถ้ามีร้านน้อย Premium ช่วยให้ขยายรัศมีการค้นหาได้สูงสุด 5 กม.",
         'ค้นหาได้แม้ไม่ให้สิทธิ์: ใน {L:tabs.home} แตะตำแหน่งที่ด้านบน แล้วพิมพ์ชื่อเมืองหรือที่อยู่ ถ้าจะกลับไปใช้ตำแหน่งของคุณ ให้แตะ {L:home.useCurrentLocation}',
         'รายละเอียดเพิ่มเติมใน{link:privacy|นโยบายความเป็นส่วนตัว}',
       ]],

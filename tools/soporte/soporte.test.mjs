@@ -16,7 +16,7 @@ test('the 19 languages of the app, each with every text and question', () => {
     assert.deepEqual(Object.keys(TEXTS[lang]).sort(), keys, lang);
     for (const [key] of QUESTIONS) {
       const [q, answer] = TEXTS[lang].q[key];
-      assert.ok(q && answer.length >= 2, `${lang} ${key}`);
+      assert.ok(q && answer.length >= 1 && answer.every(Boolean), `${lang} ${key}`);
     }
     assert.equal(TEXTS[lang].q.password[2], 'badge', `${lang}: password reset is 1.4.1`);
   }

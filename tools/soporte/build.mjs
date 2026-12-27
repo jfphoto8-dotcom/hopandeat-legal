@@ -17,6 +17,8 @@ export const INSTAGRAM_URL = 'https://www.instagram.com/hopandeat/';
 export const LANGS = Object.keys(LANG_NAMES);
 export const DEFAULT_LANG = 'es';
 export const QUESTIONS = [
+  ['how', 'como-funciona'],
+  ['premium', 'que-incluye-premium'],
   ['cancel', 'cancelar-premium'],
   ['restore', 'restaurar-compras'],
   ['password', 'recuperar-contrasena'],
