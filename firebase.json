@@ -29,6 +29,7 @@
       { "source": "/delete-account", "destination": "/delete-account.html" },
       { "source": "/reviews", "destination": "/reviews.html" },
       { "source": "/sorteo", "destination": "/sorteo.html" },
+      { "source": "/soporte", "destination": "/soporte.html" },
       { "source": "/404", "destination": "/404.html" }
     ],
     "headers": [
