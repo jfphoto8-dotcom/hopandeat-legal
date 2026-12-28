@@ -30,9 +30,27 @@
       { "source": "/reviews", "destination": "/reviews.html" },
       { "source": "/sorteo", "destination": "/sorteo.html" },
       { "source": "/soporte", "destination": "/soporte.html" },
+      { "source": "/ig", "destination": "/ig.html" },
+      { "source": "/tiktok", "destination": "/tiktok.html" },
       { "source": "/404", "destination": "/404.html" }
     ],
     "headers": [
+      {
+        "source": "/ig",
+        "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }, { "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "/ig.html",
+        "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }, { "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "/tiktok",
+        "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }, { "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "/tiktok.html",
+        "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }, { "key": "Cache-Control", "value": "no-cache" }]
+      },
       {
         "source": "/.well-known/apple-app-site-association",
         "headers": [{ "key": "Content-Type", "value": "application/json" }]

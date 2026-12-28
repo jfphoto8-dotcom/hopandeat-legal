@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>HopAndEat</title>
+  <link rel="icon" type="image/png" href="/app-icon.png">
+  <link rel="apple-touch-icon" href="/app-icon.png">
+  <style>
+    @font-face { font-family: 'Fraunces'; src: url('/fonts/Fraunces_700Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('/fonts/Inter_400Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('/fonts/Inter_700Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+    :root { --bg: #FBF7F4; --text: #2B1A0E; --muted: #6B5444; --title: #5C3317; --card: #FFFFFF; --border: #EFE5DC; --accent: #A4601C; --blob1: #EFE5DC; --blob2: #E8B57A; --blob2-op: 0.35; --primary-bg: #5C3317; --primary-text: #FBF7F4; --outline: #C47A2B; --shadow: 0 16px 40px rgba(43,26,14,0.08); }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #1C1008; --text: #FBF7F4; --muted: rgba(251,247,244,0.68); --title: #E8B57A; --card: #2C1A0E; --border: rgba(196,122,43,0.22); --accent: #E8B57A; --blob1: #2C1A0E; --blob2: #C47A2B; --blob2-op: 0.18; --primary-bg: #C47A2B; --primary-text: #1C1008; --outline: #C47A2B; --shadow: none; }
+      .brand .wordmark { filter: brightness(0) invert(0.96); }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 32px 20px 48px; position: relative; overflow-x: hidden; }
+    body::before { content: ''; position: fixed; width: 420px; height: 420px; border-radius: 50%; background: var(--blob1); top: -160px; inset-inline-end: -140px; z-index: -1; }
+    body::after { content: ''; position: fixed; width: 200px; height: 200px; border-radius: 50%; background: var(--blob2); opacity: var(--blob2-op); bottom: -70px; inset-inline-start: -50px; z-index: -1; }
+    main { width: 100%; max-width: 440px; }
+    .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; margin-bottom: 28px; }
+    .brand .icon { width: 48px; height: 48px; border-radius: 12px; display: block; }
+    .brand .wordmark { height: 30px; width: auto; display: block; }
+    h1 { font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 34px; line-height: 1.1; color: var(--title); }
+    .intro { margin-top: 10px; font-size: 16px; line-height: 1.45; color: var(--muted); }
+    .card { margin-top: 24px; padding: 24px 24px 20px; background: var(--card); border: 1px solid var(--border); border-radius: 24px; box-shadow: var(--shadow); }
+    .status { font-weight: 700; font-size: 17px; color: var(--title); }
+    .actions { display: flex; flex-direction: column; gap: 12px; margin-top: 16px; }
+    .button { display: block; text-align: center; text-decoration: none; padding: 13px 20px; border-radius: 999px; background: transparent; color: var(--title); border: 1.5px solid var(--outline); }
+    .button.primary { background: var(--primary-bg); color: var(--primary-text); border-color: var(--primary-bg); }
+    .button .store { display: block; font-weight: 700; font-size: 17px; }
+    .button .devices { display: block; margin-top: 2px; font-size: 13px; opacity: 0.8; }
+    .note { margin-top: 14px; text-align: center; font-size: 13px; line-height: 1.45; color: var(--muted); }
+    footer { margin-top: 32px; text-align: center; font-size: 13px; }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand" href="/" aria-label="HopAndEat"><img class="icon" src="/app-icon.png" alt="" width="48" height="48"><img class="wordmark" src="/wordmark.png" alt="HopAndEat" height="30"></a>
+    <h1 id="title">Get HopAndEat</h1>
+    <p class="intro" id="tagline">Restaurants and bars near you.</p>
+    <section class="card">
+      <p class="status" id="status">Choose your store:</p>
+      <div class="actions">
+        <a class="button primary" id="ios" href="https://apps.apple.com/app/apple-store/id6805847481?pt=129370469&amp;ct=tiktok&amp;mt=8"><span class="store" translate="no">App Store</span><span class="devices" translate="no">iPhone · iPad</span></a>
+        <a class="button primary" id="android" href="https://play.google.com/store/apps/details?id=com.hopandeat.app&amp;referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dlanzamiento_140"><span class="store" translate="no">Google Play</span><span class="devices" translate="no">Android</span></a>
+      </div>
+      <p class="note" id="hint" hidden>If it doesn't open by itself, tap your store's button.</p>
+    </section>
+    <footer><a href="/" translate="no">hopandeat.app</a></footer>
+  </main>
+  <script>
+    (function () {
+      var TEXTS = {"es":{"title":"Descarga HopAndEat","tagline":"Restaurantes y bares cerca de ti.","opening":"Abriendo la tienda…","choose":"Elige tu tienda:","hint":"Si no se abre sola, toca el botón de tu tienda."},"en":{"title":"Get HopAndEat","tagline":"Restaurants and bars near you.","opening":"Opening the store…","choose":"Choose your store:","hint":"If it doesn't open by itself, tap your store's button."},"fr":{"title":"Télécharger HopAndEat","tagline":"Restaurants et bars près de chez vous.","opening":"Ouverture de la boutique…","choose":"Choisissez votre boutique :","hint":"Si elle ne s'ouvre pas toute seule, touchez le bouton de votre boutique."},"de":{"title":"HopAndEat laden","tagline":"Restaurants und Bars in deiner Nähe.","opening":"Store wird geöffnet …","choose":"Wähle deinen Store:","hint":"Falls er sich nicht von selbst öffnet, tippe auf den Button deines Stores."},"it":{"title":"Scarica HopAndEat","tagline":"Ristoranti e bar vicino a te.","opening":"Apertura dello store…","choose":"Scegli il tuo store:","hint":"Se non si apre da solo, tocca il pulsante del tuo store."},"pt":{"title":"Descarrega a HopAndEat","tagline":"Restaurantes e bares perto de ti.","opening":"A abrir a loja…","choose":"Escolhe a tua loja:","hint":"Se não abrir sozinha, toca no botão da tua loja."},"nl":{"title":"Download HopAndEat","tagline":"Restaurants en bars bij jou in de buurt.","opening":"De winkel wordt geopend…","choose":"Kies je winkel:","hint":"Gaat hij niet vanzelf open? Tik op de knop van je winkel."},"no":{"title":"Last ned HopAndEat","tagline":"Restauranter og barer i nærheten.","opening":"Åpner butikken …","choose":"Velg butikk:","hint":"Åpnes den ikke av seg selv, trykk på knappen for butikken din."},"sv":{"title":"Ladda ned HopAndEat","tagline":"Restauranger och barer nära dig.","opening":"Öppnar butiken …","choose":"Välj butik:","hint":"Om den inte öppnas av sig själv trycker du på knappen för din butik."},"da":{"title":"Hent HopAndEat","tagline":"Restauranter og barer i nærheden.","opening":"Åbner butikken …","choose":"Vælg butik:","hint":"Åbner den ikke af sig selv, så tryk på knappen for din butik."},"fi":{"title":"Lataa HopAndEat","tagline":"Ravintolat ja baarit lähelläsi.","opening":"Avataan kauppaa…","choose":"Valitse kauppa:","hint":"Jos kauppa ei aukea itsestään, napauta sen painiketta."},"is":{"title":"Sæktu HopAndEat","tagline":"Veitingastaðir og barir nálægt þér.","opening":"Opna verslunina…","choose":"Veldu verslun:","hint":"Ef hún opnast ekki sjálf skaltu ýta á hnappinn fyrir þína verslun."},"ru":{"title":"Скачать HopAndEat","tagline":"Рестораны и бары рядом с вами.","opening":"Открываем магазин…","choose":"Выберите магазин:","hint":"Если он не откроется сам, нажмите кнопку своего магазина."},"ar":{"title":"حمّل HopAndEat","tagline":"مطاعم وبارات قريبة منك.","opening":"جارٍ فتح المتجر…","choose":"اختر متجرك:","hint":"إذا لم يُفتح تلقائيًا، فاضغط على زر متجرك."},"ja":{"title":"HopAndEat をダウンロード","tagline":"近くのレストランとバー。","opening":"ストアを開いています…","choose":"ストアを選んでください：","hint":"自動で開かない場合は、ストアのボタンをタップしてください。"},"ko":{"title":"HopAndEat 다운로드","tagline":"내 주변 레스토랑과 바.","opening":"스토어를 여는 중…","choose":"스토어를 선택하세요:","hint":"자동으로 열리지 않으면 스토어 버튼을 누르세요."},"zh-CN":{"title":"下载 HopAndEat","tagline":"你身边的餐厅和酒吧。","opening":"正在打开应用商店…","choose":"请选择应用商店：","hint":"如果没有自动打开，请点按对应商店的按钮。"},"zh-TW":{"title":"下載 HopAndEat","tagline":"你附近的餐廳和酒吧。","opening":"正在開啟商店…","choose":"請選擇商店：","hint":"如果沒有自動開啟，請點一下你的商店按鈕。"},"th":{"title":"ดาวน์โหลด HopAndEat","tagline":"ร้านอาหารและบาร์ใกล้คุณ","opening":"กำลังเปิดสโตร์…","choose":"เลือกสโตร์ของคุณ:","hint":"หากสโตร์ไม่เปิดเอง ให้แตะปุ่มสโตร์ของคุณ"}};
+      var LANGS = ["es","en","fr","de","it","pt","nl","no","sv","da","fi","is","ru","ar","ja","ko","zh-CN","zh-TW","th"];
+      function match(tag) {
+        var parts = String(tag || '').trim().toLowerCase().replace(/_/g, '-').split('-');
+        var base = parts[0];
+        if (base === 'zh') {
+          var rest = parts.slice(1);
+          return rest.some(function (p) { return p === 'hant' || p === 'tw' || p === 'hk' || p === 'mo'; }) ? 'zh-TW' : 'zh-CN';
+        }
+        if (base === 'nb' || base === 'nn' || base === 'no') return 'no';
+        return LANGS.indexOf(base) >= 0 ? base : null;
+      }
+      function pick() {
+        var asked = match(new URLSearchParams(location.search).get('lang'));
+        if (asked) return asked;
+        var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+        for (var i = 0; i < list.length; i++) { var l = match(list[i]); if (l) return l; }
+        return "en";
+      }
+      var ua = navigator.userAgent || '';
+      // iPadOS reports itself as a Mac; the touch screen gives it away.
+      var device = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'ios'
+        : /Android/i.test(ua) ? 'android' : null;
+      var lang = pick();
+      var t = TEXTS[lang];
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.title = t.title;
+      document.getElementById('title').textContent = t.title;
+      document.getElementById('tagline').textContent = t.tagline;
+      document.getElementById('status').textContent = device ? t.opening : t.choose;
+      document.getElementById('hint').textContent = t.hint;
+      if (!device) return;
+      // On a phone its own store goes first and filled, the other stays below.
+      var mine = document.getElementById(device);
+      var other = document.getElementById(device === 'ios' ? 'android' : 'ios');
+      other.classList.remove('primary');
+      mine.parentNode.insertBefore(mine, other);
+      document.getElementById('hint').hidden = false;
+      setTimeout(function () { location.replace(mine.href); }, 300);
+    })();
+  </script>
+</body>
+</html>

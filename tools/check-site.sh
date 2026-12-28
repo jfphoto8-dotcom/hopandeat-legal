@@ -10,12 +10,13 @@
 # so placePage never asks Google), and og-place.png is 404 on Pages until it reaches main.
 # /soporte.html, /soporte and /soporte?lang=en are 404 on Pages until the soporte branch is merged
 # and served (Pages has no /soporte rewrite: /soporte stays 404 there for good).
+# /ig and /tiktok (bio links, branch enlaces-redes) are 404 until that branch is deployed.
 set -uo pipefail
 A="${1:?first host}"; B="${2:?second host}"
 TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
 URLS=( / /index.html /index /privacy.html /privacy /terms.html /terms
   /delete-account.html /delete-account /reviews.html /reviews /sorteo.html /sorteo
-  /soporte.html /soporte "/soporte?lang=en"
+  /soporte.html /soporte "/soporte?lang=en" /ig /ig.html /tiktok /tiktok.html
   /404.html /404 /README.md /.well-known/assetlinks.json /.well-known/apple-app-site-association
   /app-icon.png /og-place.png /appstore.svg /googleplay.png /logo.png /og-invite.png /wordmark.png
   "/Screenshot%20hop%20and%20eat.jpeg" "/screenshot%20hop%20and%20eat%202.jpeg" "/screenshot%20hop%20and%20eat%203.jpeg"
